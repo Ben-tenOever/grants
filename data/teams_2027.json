@@ -1,0 +1,843 @@
+{
+ "generated": "2026-12-11",
+ "scope": "Microbiology, ISG, Pathology, Biochemistry & Molecular Pharmacology and Cell Biology. Jeffrey Weiser is excluded as retiring and Kenneth Stapleford as no longer at NYU. Built against the opportunities added or corrected on 11 December 2026, so this set is additive to the 50-submission slate of 30 September rather than a replacement for it.",
+ "teams": [
+  {
+   "id": "T01",
+   "tier": "large",
+   "team_type": "multi",
+   "suggested_title": "Post-Acute Respiratory Virus Disease as an Inflammatory Trajectory, Linking Airway Infection to Chronic Lung and Neurological Outcomes",
+   "contact_pi": "Benjamin tenOever",
+   "scale": "Three projects, an administrative core and a data core",
+   "opportunity_number": "RFA-AI-28-014",
+   "opportunity_title": "Systems Biology of Infection and Inflammation in Chronic Diseases (U19)",
+   "agency": "NIH / NIAID",
+   "close_date": "2027-02-18",
+   "opportunity_url": "https://www.grants.gov/search-results-detail/362952",
+   "award": "About $26M total, roughly 10 awards. CIDSB centers up to about $2.5M direct a year",
+   "members": [
+    "Benjamin tenOever",
+    "Kamal M. Khanna",
+    "Ramin Herati",
+    "Jonas Schluter",
+    "Liat Shenhav",
+    "Mila B. Ortigoza"
+   ],
+   "member_roles": [
+    {
+     "name": "Benjamin tenOever",
+     "group": "Microbiology",
+     "role": "PD/PI, Project 1"
+    },
+    {
+     "name": "Kamal M. Khanna",
+     "group": "Microbiology",
+     "role": "Project 2"
+    },
+    {
+     "name": "Ramin Herati",
+     "group": "Microbiology",
+     "role": "Project 3"
+    },
+    {
+     "name": "Jonas Schluter",
+     "group": "Microbiology",
+     "role": "Data and modeling core"
+    },
+    {
+     "name": "Liat Shenhav",
+     "group": "Microbiology",
+     "role": "Data and modeling core"
+    },
+    {
+     "name": "Mila B. Ortigoza",
+     "group": "Microbiology",
+     "role": "Clinical cohort and specimen core"
+    }
+   ],
+   "aims": [
+    {
+     "label": "Project 1",
+     "title": "Define the durable transcriptional state left in airway tissue after influenza and RSV clearance",
+     "description": "Longitudinal single-cell and spatial transcriptomics of airway epithelium and resident immune populations across the acute and post-acute window, to establish which interferon-driven and repair-associated programmes resolve and which persist. Causality tested with vectored perturbation of the candidate persistent programmes."
+    },
+    {
+     "label": "Project 2",
+     "title": "Determine whether resident macrophage reprogramming is the carrier of post-viral inflammatory memory",
+     "description": "Trained-immunity phenotyping of lung-resident and recruited macrophage populations after resolution, asking whether altered chromatin and metabolic states predict exaggerated responses to a second, unrelated challenge, and whether depletion or reprogramming resets the trajectory."
+    },
+    {
+     "label": "Project 3",
+     "title": "Anchor the mechanistic signatures in a human longitudinal cohort",
+     "description": "Systems immunology on serial human samples spanning acute infection through twelve months, testing whether the tissue-derived signatures from Projects 1 and 2 are measurable peripherally and whether they stratify people who develop persistent respiratory or neurological symptoms."
+    },
+    {
+     "label": "Data core",
+     "title": "Multiomic integration and trajectory modelling",
+     "description": "Joint modelling across transcriptomic, immunophenotypic and clinical data, with explicit handling of longitudinal structure, to produce the integrated inflammatory-trajectory model the announcement asks for."
+    }
+   ],
+   "rationale_detailed": "This is the single best-fit NIH opportunity on the board for the department as a whole, and it is the live announcement matching a U19 that was already being planned around lung-brain crosstalk. NIAID posted it on 4 November with one firm receipt date. The required shape is a systems-biology center linking infection to chronic inflammatory disease using longitudinal human data, multiomics and computational modelling, with influenza and RSV named explicitly in scope. The department holds all four necessary pieces, namely vectored perturbation and transcriptomics, respiratory macrophage immunology, human systems immunology with cohort access, and microbiome-scale statistical modelling.",
+   "next_steps": [
+    "Confirm whether a letter of intent is required. The announcement runs to roughly 139,000 characters and was only read in part, so this is genuinely unresolved and it gates the timeline.",
+    "Open the NIAID programme conversation immediately. Nine weeks is short for a U19 and these are normally shaped with programme staff.",
+    "Decide the CIDSB versus SBI center framing early, since the budget rules differ, CIDSB being capped near $2.5M direct a year while SBI centers are uncapped but must match actual need.",
+    "Audit every proposed subaward. Non-US components are ineligible and a single foreign subaward makes the application non-compliant.",
+    "Note that NHLBI and NHGRI participate, which widens the credible co-investigator pool beyond the usual NIAID set."
+   ],
+   "profile_gaps": [
+    "A neurological or neuroimmunology co-investigator is not in the five named groups and would need recruiting from Neurology or Neuroscience if the brain arm is retained."
+   ]
+  },
+  {
+   "id": "T02",
+   "tier": "large",
+   "team_type": "multi",
+   "suggested_title": "A Seasonal Influenza Vaccine That Carries Pandemic Breadth, Built on Vectored Delivery and Conserved Antigen Presentation",
+   "contact_pi": "Benjamin tenOever",
+   "scale": "Platform lead plus immunology and clinical correlates",
+   "opportunity_number": "RPP-27-08-PBD1",
+   "opportunity_title": "BARDA RRPV, Protection Before Day One, a broadly protective influenza vaccine",
+   "agency": "HHS / ASPR / BARDA",
+   "close_date": "2027-01-22",
+   "opportunity_url": "https://www.rrpv.org/opportunities",
+   "award": "Other Transaction through the RRPV consortium",
+   "members": [
+    "Benjamin tenOever",
+    "Ralf Duerr",
+    "Ramin Herati",
+    "Mila B. Ortigoza"
+   ],
+   "member_roles": [
+    {
+     "name": "Benjamin tenOever",
+     "group": "Microbiology",
+     "role": "Lead, vaccine platform"
+    },
+    {
+     "name": "Ralf Duerr",
+     "group": "Microbiology",
+     "role": "Viral evolution and breadth assessment"
+    },
+    {
+     "name": "Ramin Herati",
+     "group": "Microbiology",
+     "role": "Human immunogenicity and correlates"
+    },
+    {
+     "name": "Mila B. Ortigoza",
+     "group": "Microbiology",
+     "role": "Translational and clinical interface"
+    }
+   ],
+   "aims": [
+    {
+     "label": "Aim 1",
+     "title": "Build the seasonal-format candidate that presents conserved antigen alongside the strain-matched component",
+     "description": "Construct and characterise the vaccine candidate in the format BARDA asks for, namely something that can be given routinely as a seasonal product, while adding presentation of conserved epitopes capable of carrying breadth against pandemic-potential subtypes."
+    },
+    {
+     "label": "Aim 2",
+     "title": "Measure breadth against drifted and zoonotic challenge, not just the matched strain",
+     "description": "Systematic cross-reactivity and protection testing against antigenically drifted seasonal viruses and against H5 and H7 subtypes, with the breadth endpoint defined in advance rather than measured opportunistically."
+    },
+    {
+     "label": "Aim 3",
+     "title": "Establish the human correlate that would make breadth measurable in a licensure path",
+     "description": "Immunogenicity profiling to identify a measurable correlate of the cross-protective response, since a seasonal product claiming pandemic breadth needs an assay a regulator will accept."
+    }
+   ],
+   "rationale_detailed": "This maps directly onto the universal influenza A vaccine programme and is the best-matched non-NIH opportunity found anywhere this cycle. BARDA has written the universal-vaccine thesis as a procurement requirement, asking for something given routinely for seasonal influenza that nonetheless carries meaningful cross-protection. Two independent signals say this direction is well supported right now. Both chambers' FY2027 Labor-HHS bills carry an identical provision of not less than $270 million within NIAID for universal influenza vaccine research, which is the most bipartisan NIH line item found in this refresh, and BARDA is separately buying the same capability through RRPV.",
+   "next_steps": [
+    "CONFIRM RRPV MEMBERSHIP FIRST. Only members may respond, membership is free with no fees, academic institutions are explicitly eligible, and the application takes weeks to clear at institutional level. This is the binding item on all three January RRPV deadlines, not the science.",
+    "Treat the three RRPV deadlines as one decision, since 22, 25 and 26 January fall behind a single membership agreement.",
+    "Decide early whether to lead or to join a manufacturer-led team, since BARDA buys advanced development rather than discovery."
+   ],
+   "profile_gaps": [
+    "No in-house GMP or manufacturing capability, so a manufacturing partner is required for anything past the candidate stage."
+   ]
+  },
+  {
+   "id": "T03",
+   "tier": "large",
+   "team_type": "multi",
+   "suggested_title": "Avian Influenza Resilience in Poultry Through Host Gene Editing, Moving a Non-Vaccine Intervention Toward Regulatory Evaluation",
+   "contact_pi": "Benjamin tenOever",
+   "scale": "Single center award with veterinary and regulatory partners",
+   "opportunity_number": "PAR-24-251",
+   "opportunity_title": "FDA Animal and Veterinary Innovation Centers (U18)",
+   "agency": "FDA / CVM",
+   "close_date": "2027-05-14",
+   "opportunity_url": "https://grants.nih.gov/grants/guide/pa-files/PAR-24-251.html",
+   "award": "Escalating ceiling, $1.0M rising to $2.0M total costs across five years, about 8 awards",
+   "members": [
+    "Benjamin tenOever",
+    "Ralf Duerr",
+    "Alejandro Pironti"
+   ],
+   "member_roles": [
+    {
+     "name": "Benjamin tenOever",
+     "group": "Microbiology",
+     "role": "PD/PI, host engineering"
+    },
+    {
+     "name": "Ralf Duerr",
+     "group": "Microbiology",
+     "role": "Viral evolution and escape"
+    },
+    {
+     "name": "Alejandro Pironti",
+     "group": "Microbiology",
+     "role": "Genomics and surveillance analytics"
+    }
+   ],
+   "aims": [
+    {
+     "label": "Aim 1",
+     "title": "Establish the engineered host restriction in avian cells and define its mechanism",
+     "description": "Characterise the engineered restriction of influenza replication in avian cell systems, establishing the mechanism precisely enough that a regulator can reason about it, which is what distinguishes a center award from a discovery grant here."
+    },
+    {
+     "label": "Aim 2",
+     "title": "Test durability against escape under sustained selective pressure",
+     "description": "Serial passage and deep sequencing under the engineered restriction to quantify the genetic barrier to escape, since a resistance strategy that is one mutation deep is not a countermeasure."
+    },
+    {
+     "label": "Aim 3",
+     "title": "Define what reduced viral circulation would have to look like to count as success",
+     "description": "Work with FDA's stated priority of reducing viral circulation to define measurable endpoints and a qualification path, which is the part of this programme that is regulatory science rather than virology."
+    }
+   ],
+   "rationale_detailed": "FDA states that highly pathogenic avian influenza is the immediate focus of this programme's first funding cycle, and research area 1 names non-vaccine interventions and gene editing for HPAI resistance explicitly. That is an unusually exact description of work already underway here. Eligibility is restricted to institutions of higher education, which is favourable rather than limiting. It is also the only avian influenza intervention money found at FDA, and it sits in the veterinary centre, which is not where anyone in a microbiology department would normally look.",
+   "next_steps": [
+    "READ THE FOREIGN-COMPONENT BAR BEFORE STRUCTURING ANYTHING. Foreign organizations AND foreign components are both ineligible, so an overseas collaborator cannot sit on the prime award. Existing international work of this kind has to be restructured or run unfunded alongside it.",
+    "Letter of intent is due 30 days before the receipt date.",
+    "Note the final cycle is 12 May 2028, so there is one further attempt after this one.",
+    "Pair this with the USDA APHIS NADPRP tracks closing 3 February 2027 if a surveillance arm is wanted, since the surveillance money is not at FDA."
+   ],
+   "profile_gaps": [
+    "No in-house poultry facility or veterinary partner within the named groups. A collaborating institution with avian challenge capability is required and must be domestic."
+   ]
+  },
+  {
+   "id": "T04",
+   "tier": "large",
+   "team_type": "multi",
+   "suggested_title": "Human Airway Microphysiological Systems Qualified as Infectious Disease Models, From Construction to a Regulatory Context of Use",
+   "contact_pi": "Mila B. Ortigoza",
+   "scale": "One Overall, three cores and three research projects",
+   "opportunity_number": "RFA-AI-28-012",
+   "opportunity_title": "Translational Centers Using Microphysiological Systems for Infectious Diseases (U54)",
+   "agency": "NIH / NIAID",
+   "close_date": "2027-01-29",
+   "opportunity_url": "https://www.grants.gov/search-results-detail/362954",
+   "award": "About $15M in FY2028 across roughly 7 to 11 awards, no stated ceiling",
+   "members": [
+    "Mila B. Ortigoza",
+    "Benjamin tenOever",
+    "Liam Holt",
+    "Kamal M. Khanna",
+    "Andrea H. Brand"
+   ],
+   "member_roles": [
+    {
+     "name": "Mila B. Ortigoza",
+     "group": "Microbiology",
+     "role": "PD/PI, Overall"
+    },
+    {
+     "name": "Benjamin tenOever",
+     "group": "Microbiology",
+     "role": "Research Project, viral infection models"
+    },
+    {
+     "name": "Liam Holt",
+     "group": "Institute for Systems Genetics",
+     "role": "Research Project, tissue biophysics"
+    },
+    {
+     "name": "Kamal M. Khanna",
+     "group": "Microbiology",
+     "role": "Research Project, immune competence"
+    },
+    {
+     "name": "Andrea H. Brand",
+     "group": "Cell Biology",
+     "role": "Organoid and tissue core"
+    }
+   ],
+   "aims": [
+    {
+     "label": "Overall and Qualification Core",
+     "title": "Define two to four contexts of use and carry them toward FDA qualification",
+     "description": "Establish the contexts of use the centre will qualify and prepare the Drug Development Tool qualification letters of intent, which is the step that makes this a regulatory-qualification programme rather than a model-building one."
+    },
+    {
+     "label": "Project 1",
+     "title": "Reproduce respiratory viral infection and host response in the platform with fidelity to human tissue",
+     "description": "Benchmark infection kinetics, innate response and epithelial damage in the system against primary human airway data, so the model is validated rather than merely constructed."
+    },
+    {
+     "label": "Project 2",
+     "title": "Add immune competence and show it changes the measured outcome",
+     "description": "Integrate immune components and demonstrate that their presence alters infection and repair readouts in ways that match human biology, which is the hardest and most differentiating part of this class of system."
+    },
+    {
+     "label": "Project 3",
+     "title": "Establish the biophysical parameters that govern reproducibility",
+     "description": "Characterise the mechanical and crowding parameters of the tissue construct and define the tolerances within which readouts are reproducible, since reproducibility is the usual reason a model fails qualification."
+    }
+   ],
+   "rationale_detailed": "New approach methodologies have become an organising principle rather than one option among several, appearing across three separate NIH and FDA solicitations in recent weeks. This is the infectious disease centre in that set. The money was previously understated on this site and in the dashboard, and the correction matters, total FY2028 commitment is about $15M across roughly 7 to 11 awards rather than the $7M across 5 that the Grants.gov synopsis implies, so the budget objection to bidding does not hold.",
+   "next_steps": [
+    "Build to the mandatory component structure from the outset, one Overall, an Administrative Core, a Qualification Core, one to two Scientific Cores and two to four Research Projects.",
+    "Respect the twelve-page cap on the Overall and on each Research Project, which is tight for this much structure.",
+    "Expect substantial NIAID programmatic steering, since it is a cooperative agreement.",
+    "Foreign organizations and foreign subawards are excluded."
+   ],
+   "profile_gaps": [
+    "Regulatory affairs expertise for the Drug Development Tool qualification path is not in the named groups and should be drawn from the institution."
+   ]
+  },
+  {
+   "id": "T05",
+   "tier": "large",
+   "team_type": "multi",
+   "suggested_title": "Host-Directed Countermeasures for Dysregulated Inflammatory Injury, Effective When Treatment Is Delayed",
+   "contact_pi": "Kamal M. Khanna",
+   "scale": "Platform plus mechanism and translational arms",
+   "opportunity_number": "RPP-27-14-TACTIC",
+   "opportunity_title": "BARDA RRPV, Threat-Agnostic CBRN Therapeutics (TACTIC)",
+   "agency": "HHS / ASPR / BARDA",
+   "close_date": "2027-01-26",
+   "opportunity_url": "https://www.rrpv.org/opportunities",
+   "award": "Other Transaction through the RRPV consortium",
+   "members": [
+    "Kamal M. Khanna",
+    "Benjamin tenOever",
+    "Stefan Feske",
+    "Robert J. Schneider"
+   ],
+   "member_roles": [
+    {
+     "name": "Kamal M. Khanna",
+     "group": "Microbiology",
+     "role": "Lead, inflammatory injury"
+    },
+    {
+     "name": "Benjamin tenOever",
+     "group": "Microbiology",
+     "role": "Host pathway modulation"
+    },
+    {
+     "name": "Stefan Feske",
+     "group": "Pathology",
+     "role": "Immune signalling and calcium-dependent effector function"
+    },
+    {
+     "name": "Robert J. Schneider",
+     "group": "Microbiology",
+     "role": "Translational control and tissue repair"
+    }
+   ],
+   "aims": [
+    {
+     "label": "Aim 1",
+     "title": "Identify the shared host injury programme across chemically and biologically distinct exposures",
+     "description": "Transcriptomic and immunophenotypic profiling across structurally unrelated injurious exposures to isolate the convergent host response that a threat-agnostic therapeutic would target."
+    },
+    {
+     "label": "Aim 2",
+     "title": "Test modulation of that programme at delayed time points",
+     "description": "Intervene after the point at which agent-specific therapy would already have failed, which is the condition BARDA specifies and the one most preclinical work avoids."
+    },
+    {
+     "label": "Aim 3",
+     "title": "Prioritise repurposed and label-expanded agents that could move quickly",
+     "description": "Screen existing approved agents against the convergent programme, since BARDA explicitly invites repurposed, dual-use and label-expanded therapeutics and those carry a far shorter development path."
+    }
+   ],
+   "rationale_detailed": "TACTIC was posted on 10 December 2026 and is the newest item on this list. It asks for countermeasures targeting shared harmful host responses rather than specific agents, which is host-directed rather than pathogen-directed and is the framing this department already works in. The delayed-presentation requirement is the distinguishing constraint and it is also what makes the opportunity unusual, because most countermeasure work assumes early intervention.",
+   "next_steps": [
+    "RRPV membership is required, as for the other two January calls.",
+    "Decide whether to bid this alongside PBD1 and the egg-based call or to concentrate, since all three fall within five days.",
+    "Watch for DEFEND, the draft RRPV notice on trained innate immunity, which is an even closer fit and will use the same membership route."
+   ],
+   "profile_gaps": []
+  },
+  {
+   "id": "T06",
+   "tier": "large",
+   "team_type": "multi",
+   "suggested_title": "An RNomics Technology Center for Measuring and Perturbing the Functional RNome in Infection and Stress",
+   "contact_pi": "Joel G. Belasco",
+   "scale": "Technology center with method and application arms",
+   "opportunity_number": "RFA-RM-28-005 / -006",
+   "opportunity_title": "NIH Common Fund RNomics program",
+   "agency": "NIH / Common Fund",
+   "close_date": "2027-02-15",
+   "opportunity_url": "https://www.grants.gov/search-grants",
+   "award": "Roughly $8M across ten awards for the technology announcement",
+   "members": [
+    "Joel G. Belasco",
+    "Robert J. Schneider",
+    "Ian J. Mohr",
+    "Benjamin tenOever",
+    "Angus C. Wilson"
+   ],
+   "member_roles": [
+    {
+     "name": "Joel G. Belasco",
+     "group": "Microbiology",
+     "role": "PD/PI, RNA stability and modification"
+    },
+    {
+     "name": "Robert J. Schneider",
+     "group": "Microbiology",
+     "role": "Translational control"
+    },
+    {
+     "name": "Ian J. Mohr",
+     "group": "Microbiology",
+     "role": "Post-transcriptional regulation under stress"
+    },
+    {
+     "name": "Benjamin tenOever",
+     "group": "Microbiology",
+     "role": "RNA perturbation and vectored delivery"
+    },
+    {
+     "name": "Angus C. Wilson",
+     "group": "Microbiology",
+     "role": "RNA processing"
+    }
+   ],
+   "aims": [
+    {
+     "label": "Aim 1",
+     "title": "Build methods that read RNA fate rather than RNA abundance",
+     "description": "Develop and benchmark approaches that measure decay, modification and translational engagement directly, since abundance alone has repeatedly proved a poor proxy for function."
+    },
+    {
+     "label": "Aim 2",
+     "title": "Establish programmable perturbation of specific transcripts in intact tissue",
+     "description": "Extend vectored and microRNA-gated approaches so that individual transcripts can be perturbed in defined cell types, which converts descriptive RNomics into a causal method."
+    },
+    {
+     "label": "Aim 3",
+     "title": "Demonstrate the toolset on infection and stress, where RNA fate changes fastest",
+     "description": "Apply the methods to viral infection and cellular stress as the demonstration case, since these produce the largest and best-characterised shifts in RNA fate and therefore the clearest validation."
+    }
+   ],
+   "rationale_detailed": "The Common Fund RNomics set is the closest thing to this department's core discipline anywhere in NIH's forward pipeline, and the department holds an unusual concentration of RNA biology, with mRNA decay, translational control, post-transcriptional regulation under stress, RNA processing and RNA virology all represented within one group. One correction worth noting, the set is FOUR announcements rather than the three previously tracked, the missing one being RFA-RM-28-005 on Technology Enhancement Centers, which is the centre-scale vehicle a department rather than a single lab would bid.",
+   "next_steps": [
+    "ALL FOUR ANNOUNCEMENTS ARE FORECAST ONLY with no close date published on any of them, so the February date shown is an estimate and nothing can be submitted yet.",
+    "Read RFA-RM-28-005 first when it posts, since it is the centre-scale route.",
+    "Use the interval to settle which of the five RNA groups leads, because a Common Fund centre competition rewards a single coherent technical thesis rather than a federation."
+   ],
+   "profile_gaps": []
+  },
+  {
+   "id": "T07",
+   "tier": "medium",
+   "team_type": "multi",
+   "suggested_title": "Structure-Guided Dissection of Host Restriction and Viral Evasion at the Innate Immune Interface",
+   "contact_pi": "James Lee",
+   "scale": "Two to three projects plus a structural core",
+   "opportunity_number": "RFA-AI-28-031",
+   "opportunity_title": "Centers for Structural Biology of HIV and Other Infectious Diseases (U54)",
+   "agency": "NIH / NIAID",
+   "close_date": "2027-05-28",
+   "opportunity_url": "https://www.grants.gov/search-results-detail/361050",
+   "award": "$33M in FY2028, $3.5M direct ceiling, five years",
+   "members": [
+    "James Lee",
+    "Nathaniel R. Landau",
+    "Benjamin tenOever"
+   ],
+   "member_roles": [
+    {
+     "name": "James Lee",
+     "group": "Microbiology",
+     "role": "PD/PI, structural biology"
+    },
+    {
+     "name": "Nathaniel R. Landau",
+     "group": "Microbiology",
+     "role": "Retroviral restriction and evasion"
+    },
+    {
+     "name": "Benjamin tenOever",
+     "group": "Microbiology",
+     "role": "Innate immune signalling and functional validation"
+    }
+   ],
+   "aims": [
+    {
+     "label": "Aim 1",
+     "title": "Determine the structural basis of a defined host restriction and its viral antagonism",
+     "description": "Structures of the restriction factor and antagonist complex sufficient to explain specificity, paired from the outset with functional work, since structure alone is a responsiveness failure under this announcement."
+    },
+    {
+     "label": "Aim 2",
+     "title": "Convert the structures into testable predictions about escape and breadth",
+     "description": "Use the structural model to predict which substitutions preserve antagonism and which do not, then test those predictions functionally."
+    },
+    {
+     "label": "Aim 3",
+     "title": "Establish a translational handle on the interface",
+     "description": "Identify whether the interface is druggable or exploitable for a prophylactic or therapeutic strategy, which is required because the announcement screens out work with no alignment to prevention, treatment or cure."
+    }
+   ],
+   "rationale_detailed": "This is a large NIAID centre competition where the department holds genuine structural capability alongside retrovirology and innate immunity. The responsiveness screens are unusually strict and they shape the team rather than merely the writing, because an application built around atomic-resolution structure determination alone, or relying exclusively on commercial structure services, or proposing basic work without a translational arm, is not reviewed at all.",
+   "next_steps": [
+    "The announcement opens 28 April 2027, so nothing can be submitted for over four months.",
+    "A pre-application call with NIAID programme staff is strongly encouraged and there is no letter of intent, so the call is the only pre-submission contact.",
+    "Read all four responsiveness screens as a team design document, not as boilerplate.",
+    "NIAID will not issue an award involving any foreign subaward, though unfunded international collaboration remains allowed."
+   ],
+   "profile_gaps": []
+  },
+  {
+   "id": "T08",
+   "tier": "medium",
+   "team_type": "multi",
+   "suggested_title": "A Computational Virology and Host-Response Training Programme in Biomedical Informatics and Data Science",
+   "contact_pi": "David Fenyo",
+   "scale": "Institutional training grant, predoctoral and postdoctoral",
+   "opportunity_number": "RFA-LM-28-001",
+   "opportunity_title": "NLM Institutional Training in Biomedical Informatics, Data Science and AI (T15)",
+   "agency": "NIH / NLM",
+   "close_date": "2027-02-11",
+   "opportunity_url": "https://www.grants.gov/search-results-detail/361318",
+   "award": "$17.1M across 25 awards, $775,000 ceiling",
+   "members": [
+    "David Fenyo",
+    "Jonas Schluter",
+    "Liat Shenhav",
+    "Benjamin tenOever",
+    "Alejandro Pironti"
+   ],
+   "member_roles": [
+    {
+     "name": "David Fenyo",
+     "group": "Biochemistry and Molecular Pharmacology",
+     "role": "Programme Director"
+    },
+    {
+     "name": "Jonas Schluter",
+     "group": "Microbiology",
+     "role": "Co-Director, systems and statistical modelling"
+    },
+    {
+     "name": "Liat Shenhav",
+     "group": "Microbiology",
+     "role": "Participating mentor, systems microbiology"
+    },
+    {
+     "name": "Benjamin tenOever",
+     "group": "Microbiology",
+     "role": "Participating mentor, host response and transcriptomics"
+    },
+    {
+     "name": "Alejandro Pironti",
+     "group": "Microbiology",
+     "role": "Participating mentor, microbial genomics"
+    }
+   ],
+   "aims": [
+    {
+     "label": "Component 1",
+     "title": "Predoctoral track in computational infection biology",
+     "description": "A structured predoctoral pathway combining formal informatics and statistics training with placement in wet-lab-adjacent infection biology groups, addressing the recurring gap where computational students lack biological grounding and the reverse."
+    },
+    {
+     "label": "Component 2",
+     "title": "Postdoctoral track with a methods-development requirement",
+     "description": "Postdoctoral training requiring a methods contribution rather than application alone, which is what distinguishes an NLM programme from a disciplinary T32."
+    },
+    {
+     "label": "Component 3",
+     "title": "Shared data and reproducibility curriculum",
+     "description": "A common curriculum on reproducible analysis, data management and machine learning practice, built once and used across both tracks."
+    }
+   ],
+   "rationale_detailed": "This is the obvious vehicle if the department wants a computational virology and transcriptomics training pipeline, and the timing is favourable for a structural reason. It sits OUTSIDE the NIGMS T32 consolidation entirely, being a different institute and a different mechanism, so the new one-award-per-programme-area constraint that now binds NIGMS predoctoral training does not reach it. The department has the mentor base across systems microbiology, statistical modelling, genomics and host-response transcriptomics.",
+   "next_steps": [
+    "Decide the programme director early. This is not a route for a junior PI as director but is a strong one for participating mentors.",
+    "Check the institutional training data tables requirement, which has been streamlined under the recent review changes.",
+    "Note that trainee citizenship requirements apply as for other NRSA-style mechanisms, so confirm the eligible pool before sizing the programme."
+   ],
+   "profile_gaps": []
+  },
+  {
+   "id": "T09",
+   "tier": "medium",
+   "team_type": "multi",
+   "suggested_title": "Host-Directed Antiviral Development, From Target Validation to Preclinical Efficacy in Validated Human Models",
+   "contact_pi": "Ian J. Mohr",
+   "scale": "Milestone-gated R61 into R33",
+   "opportunity_number": "PAR-28-053 / PAR-28-054",
+   "opportunity_title": "IGNITE therapeutic development, now open to antivirals (R61/R33)",
+   "agency": "NIH / NINDS with NIAID",
+   "close_date": "2027-05-01",
+   "opportunity_url": "https://www.grants.gov/search-grants",
+   "award": "$350,000 ceiling",
+   "members": [
+    "Ian J. Mohr",
+    "Benjamin tenOever",
+    "Angus C. Wilson"
+   ],
+   "member_roles": [
+    {
+     "name": "Ian J. Mohr",
+     "group": "Microbiology",
+     "role": "PD/PI, target and mechanism"
+    },
+    {
+     "name": "Benjamin tenOever",
+     "group": "Microbiology",
+     "role": "Host pathway perturbation"
+    },
+    {
+     "name": "Angus C. Wilson",
+     "group": "Microbiology",
+     "role": "Virus-host interaction and assay development"
+    }
+   ],
+   "aims": [
+    {
+     "label": "R61 phase",
+     "title": "Validate the host target and establish a tractable assay",
+     "description": "Confirm that modulating the host factor restricts replication across multiple viruses without unacceptable cellular cost, and build the assay that a screening or optimisation campaign would run on."
+    },
+    {
+     "label": "R33 phase",
+     "title": "Demonstrate preclinical efficacy against a defined milestone",
+     "description": "Move the validated agent or modality into efficacy testing, which this announcement now permits in validated in vivo models OR in validated new approach methodologies, the latter being a meaningful widening for a host-directed programme."
+    }
+   ],
+   "rationale_detailed": "Both announcements were reissued on 3 December with the word Neurotherapeutic dropped from their titles and NIAID added as a participating institute. That quiet change makes them the most plausible NIH route currently in the pipeline for a host-directed antiviral programme out of this department, and nobody would find them by searching for antiviral announcements, since the titles do not say so.",
+   "next_steps": [
+    "Opens 1 May 2027 on cycles running to 2029, so this is a planning item rather than a near-term deadline.",
+    "Confirm with NIAID programme staff that an antiviral application is welcome under an announcement whose history is neurotherapeutics, since participation by an institute does not guarantee enthusiasm.",
+    "Foreign organizations cannot apply, though foreign components are allowed, which is a looser rule than most NIAID announcements this cycle."
+   ],
+   "profile_gaps": [
+    "Medicinal chemistry is not represented in the named groups and would be needed for a small-molecule rather than a biologic route."
+   ]
+  },
+  {
+   "id": "T10",
+   "tier": "departmental",
+   "team_type": "departmental",
+   "suggested_title": "Departmental Instrumentation Strategy for January 2027, NSF MRI and NIAID S10 Run as One Decision",
+   "contact_pi": "Department of Microbiology",
+   "scale": "Institutional, not a single-lab submission",
+   "opportunity_number": "NSF 27-500 / PAR-27-021 / PAR-27-022",
+   "opportunity_title": "NSF Major Research Instrumentation and NIAID Shared and Seed Instrumentation (S10)",
+   "agency": "NSF and NIH / NIAID",
+   "close_date": "2027-01-29",
+   "opportunity_url": "https://www.nsf.gov/funding/opportunities/mri-major-research-instrumentation-program/nsf27-500/solicitation",
+   "award": "NSF $100,000 to $4,000,000 across about 60 awards. S10 ceilings per announcement",
+   "members": [
+    "Department of Microbiology"
+   ],
+   "member_roles": [
+    {
+     "name": "Department of Microbiology",
+     "group": "Microbiology",
+     "role": "Institutional submission"
+    }
+   ],
+   "aims": [
+    {
+     "label": "Action 1",
+     "title": "Run one internal instrumentation canvass covering both routes",
+     "description": "Collect instrument needs once and sort them by which route fits, rather than running separate NSF and NIH processes, since the two have different eligibility logic and a need that loses one can often bid the other."
+    },
+    {
+     "label": "Action 2",
+     "title": "Move on the NSF window immediately",
+     "description": "The window is 4 to 29 January 2027, the organizational submission limit has been ELIMINATED so there is no internal cap to win first, and voluntary committed cost sharing is prohibited."
+    },
+    {
+     "label": "Action 3",
+     "title": "Place the remainder into the S10 route, which runs to July 2028",
+     "description": "NIAID's seed and shared instrumentation announcements give a second, slower door for anything that does not fit the January window."
+    }
+   ],
+   "rationale_detailed": "This is the best single opportunity on the board for the department as a whole rather than for any one laboratory, and the January window is unusually favourable. NSF cancelled the FY2026 MRI round outright, so two years of demand arrive in one competition, and the elimination of the organizational submission limit removes the internal competition that normally consumes the lead time. Sequencing, imaging, cryo-EM and containment-adjacent instrumentation all plausibly fit. NIH's own equipment route has never been listed on this site, which left the instrumentation conversation running entirely on NSF.",
+   "next_steps": [
+    "The NSF window closes 29 January 2027 at 5pm submitting-organization local time.",
+    "MRI moves to an annual autumn cycle after this transition window, with the next two running 18 October to 19 November 2027 and 16 October to 17 November 2028, so a group that misses January waits nine months rather than a year.",
+    "Verify the current S10 ceilings and user-group requirements in the announcements, which were not confirmed during this refresh."
+   ],
+   "profile_gaps": []
+  },
+  {
+   "id": "T11",
+   "tier": "departmental",
+   "team_type": "departmental",
+   "suggested_title": "Early-Stage Investigator Visionary Award, a Departmental Eligibility Screen Before Anyone Writes",
+   "contact_pi": "Department of Microbiology",
+   "scale": "Single PI, no multi-PI permitted",
+   "opportunity_number": "PAR-28-066",
+   "opportunity_title": "Early-Stage Investigator Visionary Award (DP2)",
+   "agency": "NIH / OD, NIAID participating",
+   "close_date": "2027-01-25",
+   "opportunity_url": "https://www.grants.gov/search-results-detail/360646",
+   "award": "$300,000 direct a year for up to five years, about four awards",
+   "members": [
+    "Department of Microbiology"
+   ],
+   "member_roles": [
+    {
+     "name": "Department of Microbiology",
+     "group": "Microbiology",
+     "role": "Internal identification and support"
+    }
+   ],
+   "aims": [
+    {
+     "label": "Action 1",
+     "title": "Screen the junior cohort against the real eligibility test",
+     "description": "The PI must be postdoctoral, non-independent, or WITHIN THE FIRST YEAR of a tenure-track post, and must separately hold ESI status. This is narrower than most DP2-style awards and excludes most people who assume they qualify."
+    },
+    {
+     "label": "Action 2",
+     "title": "Resolve the pending-R01 conflict for each candidate",
+     "description": "A concurrently pending R01 is permitted if non-overlapping, but IF THAT R01 ACTIVATES FIRST THE CANDIDATE LOSES DP2 ELIGIBILITY. For anyone with an R01 in review this is a genuine fork that has to be decided deliberately."
+    },
+    {
+     "label": "Action 3",
+     "title": "Brief candidates on the K conflict",
+     "description": "A mentored K may be pending, but a DP2 recipient is barred from career development awards of any type and an awarded K must be relinquished first, which makes this a real choice against a K99 path."
+    }
+   ],
+   "rationale_detailed": "This is the best new NIH item in this cycle for the department's junior people, posted on 3 December with NIAID participating. No preliminary data are required and NIAID's stated priorities for it include new approach methodologies for infectious disease, immune dysregulation, and antimicrobial resistance work moving beyond in vitro, all of which sit within the department's range. It is listed here as a departmental action rather than as a named team because eligibility turns on individual appointment dates and award status that cannot be read off a faculty profile, and encouraging an ineligible candidate wastes a cycle.",
+   "next_steps": [
+    "Standard cycles run from 25 January 2027 through 2030, so a candidate who misses January has further chances, unlike most limited competitions.",
+    "Minimum 25 percent effort and single PI only, so it cannot be used to bring a junior colleague onto someone else's project."
+   ],
+   "profile_gaps": [
+    "Appointment start dates and current ESI status are not in the faculty profiles, so this screen has to be run from departmental records."
+   ]
+  },
+  {
+   "id": "T12",
+   "tier": "medium",
+   "team_type": "single",
+   "suggested_title": "Regulatory Science for Engineered Vaccine Vectors, Potency and Identity Assays a Regulator Would Accept",
+   "contact_pi": "Ralf Duerr",
+   "scale": "Single investigator, procurement contract",
+   "opportunity_number": "FDABAA-27-00123",
+   "opportunity_title": "FDA FY2027 Broad Agency Announcement, area 6 medical countermeasures",
+   "agency": "FDA",
+   "close_date": "2027-01-22",
+   "opportunity_url": "https://www.fda.gov/science-research/advancing-regulatory-science/regulatory-science-extramural-research-and-development-projects",
+   "award": "No published ceiling. FY2026 made 53 awards worth $63.6M",
+   "members": [
+    "Ralf Duerr",
+    "Benjamin tenOever"
+   ],
+   "member_roles": [
+    {
+     "name": "Ralf Duerr",
+     "group": "Microbiology",
+     "role": "Lead, assay development and immunogenicity"
+    },
+    {
+     "name": "Benjamin tenOever",
+     "group": "Microbiology",
+     "role": "Vector platform"
+    }
+   ],
+   "aims": [
+    {
+     "label": "Aim 1",
+     "title": "Define identity and potency measures for a vectored construct family",
+     "description": "Build the analytical measures that distinguish members of a vectored construct family and quantify potency reproducibly, which is the recurring obstacle when a platform rather than a single product goes to a regulator."
+    },
+    {
+     "label": "Aim 2",
+     "title": "Establish molecular biomarkers predicting countermeasure response",
+     "description": "Area 6 asks specifically for molecular biomarkers predicting susceptibility to emerging infectious disease threats or reduced countermeasure efficacy, which is a transcriptomics problem stated in regulatory language."
+    }
+   ],
+   "rationale_detailed": "Two reasons to treat this as more attractive than it looks. The odds improved sharply and quietly, with FY2025 drawing 308 applications for 15 awards worth $16.7M against FY2026 drawing 228 for 53 awards worth $63.6M, so the FY2026 hit rate was better than one in five. And area 6 is the real door rather than area 5, because area 5 on antimicrobial resistance turns out to be a Neisseria gonorrhoeae sequencing contract at about $300,000 rather than a general AMR call.",
+   "next_steps": [
+    "Stage One is due 22 January 2027 at 5pm ET and is a SINGLE EMAIL containing separate freestanding documents, which FDA may reject outright if incomplete or ambiguous, with no exchanges.",
+    "These are PROCUREMENT CONTRACTS, not grants, so expect FDA-negotiated indirect rates, a statement of work rather than a research plan, and a pre-award survey.",
+    "A rolling window runs to 21 September 2027 but FDA states late packages may roll to FY2028."
+   ],
+   "profile_gaps": [
+    "Contract-style budgeting and statement-of-work preparation sit with research administration rather than with the lab."
+   ]
+  },
+  {
+   "id": "T13",
+   "tier": "medium",
+   "team_type": "multi",
+   "suggested_title": "Programmable RNA and Protein Tools for Controlling Cell State, a DARPA DSO Concept While BTO Has No Door",
+   "contact_pi": "Benjamin tenOever",
+   "scale": "Rolling office-wide BAA submission",
+   "opportunity_number": "HR001126S0015",
+   "opportunity_title": "DARPA Defense Sciences Office office-wide BAA",
+   "agency": "DoD / DARPA DSO",
+   "close_date": "2027-08-27",
+   "opportunity_url": "https://www.grants.gov/search-grants",
+   "members": [
+    "Benjamin tenOever",
+    "Robert J. Schneider",
+    "Liam Holt"
+   ],
+   "award": "Varies by proposal",
+   "member_roles": [
+    {
+     "name": "Benjamin tenOever",
+     "group": "Microbiology",
+     "role": "Lead, programmable RNA tools"
+    },
+    {
+     "name": "Robert J. Schneider",
+     "group": "Microbiology",
+     "role": "Translational control"
+    },
+    {
+     "name": "Liam Holt",
+     "group": "Institute for Systems Genetics",
+     "role": "Biophysics and condensate engineering"
+    }
+   ],
+   "aims": [
+    {
+     "label": "Aim 1",
+     "title": "Programmable, reversible control of a defined cellular state",
+     "description": "Build tools that switch a cell state on and off on a defined timescale in intact tissue, which is the capability DARPA repeatedly buys and which the department's vectored and gated-delivery work already approaches."
+    },
+    {
+     "label": "Aim 2",
+     "title": "Demonstrate the control in a defence-relevant context",
+     "description": "Show the tool working in a context DARPA recognises, since office-wide submissions succeed or fail on whether a programme manager can see the application."
+    }
+   ],
+   "rationale_detailed": "BTO has had no open office-wide vehicle since 31 October 2026 and no FY2027 successor has posted, confirmed three independent ways including a Grants.gov enumeration returning zero open BTO records and DARPA's own October newsletter listing only two open BTO solicitations. One correction matters for anyone redirecting on that basis. The MXO office-wide solicitation is NOT the substitute to use, because it explicitly puts human and animal subjects research out of scope. DSO is the right door, and DSO is where DARPA's protein engineering portfolio now sits.",
+   "next_steps": [
+    "Read the DSO thrust list before writing. It was not verified during this refresh and PENG's scope should not be assumed to persist.",
+    "ONE BUDGETING CAUTION. Do not assume the research-OT authority exempts a proposal from the one-third cost-share or nontraditional-participation trigger. Recent DARPA solicitations require either significant nontraditional or nonprofit participation OR one-third cost share, and a cost share discovered late is a withdrawal rather than a revision.",
+    "ERIS remains the other live BTO-adjacent route, by video pitch, though its close date is contested between 2027 and 2031."
+   ],
+   "profile_gaps": []
+  }
+ ],
+ "department_actions": [
+  "Settle RRPV membership. Three BARDA opportunities close on 22, 25 and 26 January 2027 and NONE can be entered without an active institutional membership agreement, which is free but takes weeks.",
+  "Confirm whether RFA-AI-28-014 requires a letter of intent. The announcement was only read in part and the answer gates a nine-week timeline.",
+  "Run the instrumentation canvass once for both the NSF MRI window closing 29 January and the NIAID S10 route.",
+  "Screen the junior cohort against the DP2 eligibility test before encouraging anyone, since it is narrower than it appears.",
+  "Ask NYU Finance whether the institution is subject to the section 4968 endowment excise tax, since the House FY2027 bill would cap NIH facilities and administration at 30 percent for institutions that are."
+ ],
+ "unmatched_faculty": []
+}
