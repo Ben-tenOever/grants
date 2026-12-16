@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-11",
- "scope": "Microbiology, ISG, Pathology, Biochemistry & Molecular Pharmacology and Cell Biology. Jeffrey Weiser is excluded as retiring and Kenneth Stapleford as no longer at NYU. Built against the opportunities added or corrected on 11 December 2026, so this set is additive to the 50-submission slate of 30 September rather than a replacement for it.",
+ "generated": "2026-12-16",
+ "scope": "Microbiology, ISG, Pathology, Biochemistry & Molecular Pharmacology and Cell Biology. Kenneth Stapleford has been removed from the site entirely, having left NYU. Jeffrey Weiser is now carried as Microbiology rather than ISG and is included in the slate. The Fels laboratory was added on 16 December 2026 and matched across this set. Built against the opportunities added or corrected on 11 December 2026 and re-verified against the Grants.gov API on 16 December 2026, so this set is additive to the 50-submission slate of 30 September rather than a replacement for it.",
  "teams": [
   {
    "id": "T01",
@@ -384,7 +384,8 @@
     "Robert J. Schneider",
     "Ian J. Mohr",
     "Benjamin tenOever",
-    "Angus C. Wilson"
+    "Angus C. Wilson",
+    "J. Maximilian Fels"
    ],
    "member_roles": [
     {
@@ -411,13 +412,18 @@
      "name": "Angus C. Wilson",
      "group": "Microbiology",
      "role": "RNA processing"
+    },
+    {
+     "name": "J. Maximilian Fels",
+     "group": "Microbiology",
+     "role": "Non-canonical caps and translational readouts"
     }
    ],
    "aims": [
     {
      "label": "Aim 1",
      "title": "Build methods that read RNA fate rather than RNA abundance",
-     "description": "Develop and benchmark approaches that measure decay, modification and translational engagement directly, since abundance alone has repeatedly proved a poor proxy for function."
+     "description": "Develop and benchmark approaches that measure decay, modification and translational engagement directly, since abundance alone has repeatedly proved a poor proxy for function. Ribosome profiling, polysome profiling and in vitro translation extend this beyond decay and modification to translational engagement itself, which the department gained with the Fels laboratory."
     },
     {
      "label": "Aim 2",
@@ -433,6 +439,7 @@
    "rationale_detailed": "The Common Fund RNomics set is the closest thing to this department's core discipline anywhere in NIH's forward pipeline, and the department holds an unusual concentration of RNA biology, with mRNA decay, translational control, post-transcriptional regulation under stress, RNA processing and RNA virology all represented within one group. One correction worth noting, the set is FOUR announcements rather than the three previously tracked, the missing one being RFA-RM-28-005 on Technology Enhancement Centers, which is the centre-scale vehicle a department rather than a single lab would bid.",
    "next_steps": [
     "ALL FOUR ANNOUNCEMENTS ARE FORECAST ONLY with no close date published on any of them, so the February date shown is an estimate and nothing can be submitted yet.",
+    "The arrival of a laboratory working directly on non-canonical mRNA cap structures strengthens the technology arm, since cap chemistry is one of the RNome features the programme names and was not previously represented here.",
     "Read RFA-RM-28-005 first when it posts, since it is the centre-scale route.",
     "Use the interval to settle which of the five RNA groups leads, because a Common Fund centre competition rewards a single coherent technical thesis rather than a federation."
    ],
@@ -454,7 +461,8 @@
    "members": [
     "James Lee",
     "Nathaniel R. Landau",
-    "Benjamin tenOever"
+    "Benjamin tenOever",
+    "J. Maximilian Fels"
    ],
    "member_roles": [
     {
@@ -471,6 +479,11 @@
      "name": "Benjamin tenOever",
      "group": "Microbiology",
      "role": "Innate immune signalling and functional validation"
+    },
+    {
+     "name": "J. Maximilian Fels",
+     "group": "Microbiology",
+     "role": "Cryo-EM of host machinery remodelled by viral proteins"
     }
    ],
    "aims": [
@@ -490,7 +503,7 @@
      "description": "Identify whether the interface is druggable or exploitable for a prophylactic or therapeutic strategy, which is required because the announcement screens out work with no alignment to prevention, treatment or cure."
     }
    ],
-   "rationale_detailed": "This is a large NIAID centre competition where the department holds genuine structural capability alongside retrovirology and innate immunity. The responsiveness screens are unusually strict and they shape the team rather than merely the writing, because an application built around atomic-resolution structure determination alone, or relying exclusively on commercial structure services, or proposing basic work without a translational arm, is not reviewed at all.",
+   "rationale_detailed": "This is a large NIAID centre competition where the department holds genuine structural capability alongside retrovirology and innate immunity. The responsiveness screens are unusually strict and they shape the team rather than merely the writing, because an application built around atomic-resolution structure determination alone, or relying exclusively on commercial structure services, or proposing basic work without a translational arm, is not reviewed at all. The department now holds a second cryo-EM group, which matters under this announcement specifically, because exclusive reliance on commercial structure services is one of the four responsiveness screens and two in-house structural laboratories answer it directly.",
    "next_steps": [
     "The announcement opens 28 April 2027, so nothing can be submitted for over four months.",
     "A pre-application call with NIAID programme staff is strongly encouraged and there is no letter of intent, so the call is the only pre-submission contact.",
@@ -830,13 +843,230 @@
     "ERIS remains the other live BTO-adjacent route, by video pitch, though its close date is contested between 2027 and 2031."
    ],
    "profile_gaps": []
+  },
+  {
+   "id": "T14",
+   "tier": "medium",
+   "team_type": "single",
+   "suggested_title": "Structural and Functional Atlas of Viral Ribosome Remodelling, a MIRA Programme for a New Investigator",
+   "contact_pi": "J. Maximilian Fels",
+   "scale": "Single PD/PI, five-year programme award",
+   "opportunity_number": "PAR-27-032",
+   "opportunity_title": "MIRA (R35) for Early Stage Investigators",
+   "agency": "NIH / NIGMS",
+   "close_date": "2027-02-03",
+   "opportunity_url": "https://www.grants.gov/search-results-detail/360593",
+   "award": "$275,000 direct a year for five years",
+   "members": [
+    "J. Maximilian Fels"
+   ],
+   "member_roles": [
+    {
+     "name": "J. Maximilian Fels",
+     "group": "Microbiology",
+     "role": "Single PD/PI"
+    }
+   ],
+   "aims": [
+    {
+     "label": "Aim 1",
+     "title": "Define how human pathogens remodel the composition and structure of host ribosomes",
+     "description": "Cryo-EM and mass spectrometry of ribosomes through infection with vaccinia and vesicular stomatitis virus, built into a structural atlas rather than a single structure, which is the programme shape MIRA funds and the project shape it does not."
+    },
+    {
+     "label": "Aim 2",
+     "title": "Establish the mechanisms of viral translation regulation that follow from that remodelling",
+     "description": "Ribosome profiling, polysome profiling and in vitro translation to connect each structural change to a measurable change in what is translated, including the use of non-canonical mRNA cap structures."
+    },
+    {
+     "label": "Aim 3",
+     "title": "Trace the consequences for ribosome function across evolution",
+     "description": "Use viral homologs of translation factors and aminoacyl-tRNA synthetases, and structural phylogenetics, to ask how viral antagonism has shaped the ribosome itself."
+    }
+   ],
+   "rationale_detailed": "MIRA for Early Stage Investigators is the single best-fitting mechanism on the board for this laboratory, and the fit is mechanistic rather than thematic. NIGMS funds the mechanism of protein synthesis as fundamental biology, which is exactly how this programme is framed, and MIRA rewards a coherent five-year research direction over a three-aim project, which suits a laboratory whose work is a single question approached through several systems. The hazard to avoid is the reverse of the usual one. Framing the programme around pathogens rather than around translation would push it toward NIAID and away from the institute whose mission it actually matches.",
+   "next_steps": [
+    "Next receipt 3 February 2027, then 4 October 2027, so missing February costs eight months rather than a year.",
+    "Single PD/PI only. A multi-PI MIRA application is rejected without review, so none of the complementary departmental groups can be named as PIs.",
+    "Confirm ESI status and the eligibility window against the appointment start date before drafting, since MIRA ESI eligibility is time-limited from the first independent appointment.",
+    "A MIRA holder may not hold other NIGMS research grants, so sequence this against any other NIGMS plan."
+   ],
+   "profile_gaps": []
+  },
+  {
+   "id": "T15",
+   "tier": "medium",
+   "team_type": "single",
+   "suggested_title": "Giant DNA Viruses and Amoebal Immunity as Fundamental Biology, an NSF BIO Core Submission",
+   "contact_pi": "J. Maximilian Fels",
+   "scale": "Single investigator, no deadline",
+   "opportunity_number": "NSF 26-517",
+   "opportunity_title": "NSF BIO Core, Core Research in Biological Sciences",
+   "agency": "NSF / BIO",
+   "close_date": "2099-01-01",
+   "opportunity_url": "https://www.nsf.gov/funding/opportunities/bio-core-core-research-biological-sciences",
+   "award": "250 to 300 awards totalling $280M",
+   "members": [
+    "J. Maximilian Fels"
+   ],
+   "member_roles": [
+    {
+     "name": "J. Maximilian Fels",
+     "group": "Microbiology",
+     "role": "Single investigator"
+    }
+   ],
+   "aims": [
+    {
+     "label": "Aim 1",
+     "title": "Determine how giant DNA viruses deploy their own translation machinery",
+     "description": "Use mimivirus genetic engineering in Acanthamoeba castellanii to establish what the virally encoded translation factors and aminoacyl-tRNA synthetase homologs do during infection, a question about the boundaries of cellular life rather than about disease."
+    },
+    {
+     "label": "Aim 2",
+     "title": "Identify antiviral mechanisms in amoebae and trace them across the tree of life",
+     "description": "Screen for immune strategies in protists, then use deep homology searches and structural phylogenetics to ask which are ancient and which are lineage-specific, which is comparative evolutionary cell biology in NSF's own terms."
+    }
+   ],
+   "rationale_detailed": "This is the clearest NSF-shaped work the department has acquired in some time. The amoebal and giant-virus half of this laboratory is not disease-motivated at all, which matters because the one scope bar no NSF programme officer will soften is that NSF does not fund disease-focused or clinically motivated work. Most host-pathogen proposals from this department have to be reframed to clear that bar. This one does not, so long as the human-pathogen ribosome work stays in the NIH column and is not carried across. There is no deadline, no letter of intent, no preproposal and no cap on submissions, so the only cost of trying is the writing.",
+   "next_steps": [
+    "Approach a cluster mailbox before writing. Foundations of Life at bio-fl@nsf.gov is the likely home for the translation and evolution framing, Living Systems at bio-ls@nsf.gov for the immunity framing.",
+    "Keep the poxvirus, herpesvirus, filovirus, nairovirus and coronavirus work out of this proposal entirely. A single clinical justification sentence is what sinks NSF submissions from medical-school departments.",
+    "No deadline means this competes for attention with the February MIRA date. Write MIRA first and this second, since this one cannot be missed."
+   ],
+   "profile_gaps": []
+  },
+  {
+   "id": "T16",
+   "tier": "large",
+   "team_type": "multi",
+   "suggested_title": "Viral-Bacterial Synergy in the Upper Respiratory Tract, Rebuilt on the Parent P01 After the NIAID PAR Closed",
+   "contact_pi": "Jeffrey N. Weiser",
+   "scale": "Three projects plus a genomics core and a data core",
+   "opportunity_number": "PA-27-061",
+   "opportunity_title": "NIH Research Program Projects (Parent P01)",
+   "agency": "NIH / NIAID via the parent announcement",
+   "close_date": "2027-01-25",
+   "opportunity_url": "https://www.grants.gov/search-results-detail/361279",
+   "award": "Multi-project, no stated ceiling",
+   "members": [
+    "Jeffrey N. Weiser",
+    "Benjamin tenOever",
+    "Kamal M. Khanna",
+    "Mila B. Ortigoza",
+    "Alejandro Pironti",
+    "Jonas Schluter"
+   ],
+   "member_roles": [
+    {
+     "name": "Jeffrey N. Weiser",
+     "group": "Microbiology",
+     "role": "PD/PI, pneumococcal colonisation and transmission"
+    },
+    {
+     "name": "Benjamin tenOever",
+     "group": "Microbiology",
+     "role": "Project 2, interferon-driven epithelial reprogramming"
+    },
+    {
+     "name": "Kamal M. Khanna",
+     "group": "Microbiology",
+     "role": "Project 3, macrophage control of bacterial clearance"
+    },
+    {
+     "name": "Mila B. Ortigoza",
+     "group": "Microbiology",
+     "role": "Human airway and transmission cohorts"
+    },
+    {
+     "name": "Alejandro Pironti",
+     "group": "Microbiology",
+     "role": "Genomics core"
+    },
+    {
+     "name": "Jonas Schluter",
+     "group": "Microbiology",
+     "role": "Data and modelling core"
+    }
+   ],
+   "aims": [
+    {
+     "label": "Project 1",
+     "title": "Define how the post-viral airway licenses pneumococcal colonisation and onward transmission",
+     "description": "Mouse colonisation and transmission models with the bacterial determinants already mapped in this laboratory, neuraminidase-mediated mucus remodelling and capsule variation among them, read out in the window after influenza clearance rather than during acute infection."
+    },
+    {
+     "label": "Project 2",
+     "title": "Establish the interferon-dependent epithelial state that makes that window permissive",
+     "description": "Single-cell and spatial transcriptomics of infected airway epithelium to identify the interferon-dependent programmes that alter surface glycan and adhesin-receptor availability, with causality tested using microRNA-programmed recombinant viruses that restrict interferon induction to defined cell types."
+    },
+    {
+     "label": "Project 3",
+     "title": "Determine which macrophage populations gate bacterial clearance after viral injury",
+     "description": "Conditional and depletion genetics across airway-associated macrophage subsets to test which populations lose clearance capacity after viral injury, with the bacterial readouts supplied by Project 1 rather than modelled separately."
+    }
+   ],
+   "rationale_detailed": "The viral-bacterial synergy programme was the strongest multi-project case on the 2026 slate and it was built against PAR-27-082, which Grants.gov now returns as closed. The science did not change, the vehicle did, and the NIH Parent P01 runs to 25 May 2029 with the same 25 January receipt. Two things also changed on this side. Jeffrey Weiser is on the site as Microbiology rather than ISG, and he is the natural contact PI for a programme whose first project is pneumococcal colonisation and transmission, which is his own research rather than an adjacent interest. NYU holds an unusually complete stack for this question inside one department, the interferon biology, the bacterial colonisation genetics, the macrophage subset genetics and a physician-scientist running human airway and transmission cohorts, with bacterial carriage read out in both the mouse and the human arms.",
+   "next_steps": [
+    "Confirm first whether NIAID has reissued PAR-27-082. A reissued NIAID PAR is a better vehicle than the parent announcement because it carries institute-specific review.",
+    "Contact NIAID programme staff now either way. NIAID asks for contact fifteen weeks before receipt, so a 25 January 2027 date is already tight and a 25 May date is the realistic target.",
+    "Settle the retirement question before committing him as contact PI. A P01 commits five years and that conversation belongs ahead of the writing, not after it."
+   ],
+   "profile_gaps": []
+  },
+  {
+   "id": "T17",
+   "tier": "medium",
+   "team_type": "single",
+   "suggested_title": "Early-Stage Investigator Visionary Award, One Named Candidate Inside the First-Year Window",
+   "contact_pi": "J. Maximilian Fels",
+   "scale": "Single PI, no multi-PI permitted",
+   "opportunity_number": "PAR-28-066",
+   "opportunity_title": "Early-Stage Investigator Visionary Award (DP2)",
+   "agency": "NIH / OD, NIAID participating",
+   "close_date": "2027-01-25",
+   "opportunity_url": "https://www.grants.gov/search-results-detail/360646",
+   "award": "$300,000 direct a year for up to five years, about four awards",
+   "members": [
+    "J. Maximilian Fels"
+   ],
+   "member_roles": [
+    {
+     "name": "J. Maximilian Fels",
+     "group": "Microbiology",
+     "role": "Single PD/PI, if eligible"
+    }
+   ],
+   "aims": [
+    {
+     "label": "Aim 1",
+     "title": "Treat the ribosome as a variable rather than a constant during infection",
+     "description": "The visionary framing this mechanism asks for is available here without stretching, since the premise that pathogens rewrite ribosome composition and that this is readable structurally is a departure from treating the ribosome as fixed machinery. No preliminary data are required under this announcement."
+    },
+    {
+     "label": "Aim 2",
+     "title": "Use the protist arm as the high-risk half",
+     "description": "Antiviral mechanisms in amoebae traced across the tree of life is the kind of claim a conventional R01 panel discounts and a visionary award is built to fund."
+    }
+   ],
+   "rationale_detailed": "T11 lists the DP2 as a departmental eligibility screen because appointment dates cannot be read off a faculty profile. One candidate can now be named. A laboratory that opened in the department in November 2026 falls inside the first-year-of-a-tenure-track-post window at the 25 January 2027 receipt, which is the clause that excludes most people who assume they qualify. NIAID is participating and its stated priorities for this mechanism include new approach methodologies for infectious disease, which the amoebal and giant-virus systems answer literally rather than loosely.",
+   "next_steps": [
+    "Verify ESI status and the exact appointment date against departmental records before raising it with him. Eligibility turns on both, and encouraging an ineligible candidate costs a cycle.",
+    "Resolve the pending-R01 question. A concurrently pending R01 is permitted if non-overlapping, but if that R01 activates first the candidate loses DP2 eligibility.",
+    "This and the MIRA ESI submission are nine days apart and are alternative first-award strategies rather than a pair. Pick one deliberately. MIRA is the safer programme award, DP2 the higher-variance one, and a DP2 recipient is barred from career development awards of any type.",
+    "Standard cycles run through 2030, so a candidate who misses January 2027 has further chances."
+   ],
+   "profile_gaps": [
+    "Appointment start date and current ESI status are not in the faculty profiles and have to come from departmental records."
+   ]
   }
  ],
  "department_actions": [
   "Settle RRPV membership. Three BARDA opportunities close on 22, 25 and 26 January 2027 and NONE can be entered without an active institutional membership agreement, which is free but takes weeks.",
+  "Confirm whether NIAID has reissued PAR-27-082. Grants.gov returns the NIAID P01 as closed on 7 December 2026, which moves the department's strongest multi-project case onto the NIH Parent P01 (PA-27-061) until a reissue posts.",
   "Confirm whether RFA-AI-28-014 requires a letter of intent. The announcement was only read in part and the answer gates a nine-week timeline.",
-  "Run the instrumentation canvass once for both the NSF MRI window closing 29 January and the NIAID S10 route.",
-  "Screen the junior cohort against the DP2 eligibility test before encouraging anyone, since it is narrower than it appears.",
+  "Run the instrumentation canvass once for both the NSF MRI window closing 29 January and the NIAID S10 route. The arrival of a second cryo-EM group changes what the department should be asking for.",
+  "Screen the junior cohort against the DP2 eligibility test before encouraging anyone, since it is narrower than it appears. One named candidate now sits inside the first-year window, see T17.",
   "Ask NYU Finance whether the institution is subject to the section 4968 endowment excise tax, since the House FY2027 bill would cap NIH facilities and administration at 30 percent for institutions that are."
  ],
  "unmatched_faculty": []

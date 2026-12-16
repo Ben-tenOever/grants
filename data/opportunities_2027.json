@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-11",
- "source": "Federal Funding & Policy Watch dashboard, refreshed 11 December 2026. Every item was verified against a primary source during that refresh. Status field marks whether an item is new to this site, carried forward, corrected, or closed since the 30 September 2026 build.",
+ "generated": "2026-12-16",
+ "source": "Federal Funding & Policy Watch dashboard refreshed 11 December 2026, then re-verified against the Grants.gov API on 16 December 2026. Every open item on this page was checked against its Grants.gov record on that date. Status field marks whether an item is new to this site, carried forward, corrected, or closed since the 30 September 2026 build.",
  "counts": {
-  "total": 48,
-  "new": 20,
-  "carried": 13,
-  "corrected": 3,
+  "total": 50,
+  "new": 22,
+  "carried": 12,
+  "corrected": 4,
   "closed": 12
  },
  "opportunities": [
@@ -228,13 +228,13 @@
   {
    "key": "niaid_p01",
    "opportunity_number": "PAR-27-082",
-   "status": "carried",
+   "status": "corrected",
    "opportunity_title": "NIAID Investigator-Initiated Program Project (P01)",
    "agency": "NIH / NIAID",
-   "close_date": "2027-01-25",
+   "close_date": "2026-12-07",
    "estimated": false,
    "award": "Multi-project, no stated ceiling",
-   "note": "Recurring 25 January, 25 May and 25 September through 2029. NIAID asks for programme contact fifteen weeks ahead, so the January date is only reachable by someone who has already had that conversation.",
+   "note": "CORRECTION. Grants.gov now returns this record as CLOSED with a close date of 7 December 2026, not open to a 25 January 2027 receipt as this site previously showed. Verify whether NIAID has reissued the PAR before planning against it. Until a reissue posts, the NIH Parent P01 (PA-27-061) is the live multi-project route and runs to 25 May 2029.",
    "url": "https://www.grants.gov/search-results-detail/359732"
   },
   {
@@ -584,6 +584,30 @@
    "award": "$12M across 18 to 20 awards at a $350K direct ceiling, plus $3M for one area-3 award",
    "note": "The 9 November 2026 receipt date has passed. Later cycles are 8 October 2027 and 9 October 2028. Injury models and biomarker validation are open to transcriptomics-heavy approaches. One research area per application, no foreign organizations and no foreign subawards.",
    "url": "https://www.grants.gov/search-results-detail/361833"
+  },
+  {
+   "key": "cegs",
+   "opportunity_number": "PAR-28-064",
+   "status": "new",
+   "opportunity_title": "Centers of Excellence in Genomic Science (RM1)",
+   "agency": "NIH / NHGRI",
+   "close_date": "2029-06-27",
+   "estimated": false,
+   "award": "Not read during this refresh",
+   "note": "Posted 15 December 2026 and open to 27 June 2029. Centre-scale interdisciplinary genomics, the RM1 team test rather than a federation of projects. Award terms and due-date cycles were NOT read during this refresh, only the Grants.gov record.",
+   "url": "https://www.grants.gov/search-results-detail/360642"
+  },
+  {
+   "key": "ncbib_p41",
+   "opportunity_number": "PAR-28-096",
+   "status": "new",
+   "opportunity_title": "National Centers for Biomedical Imaging and Bioengineering (NCBIB) (P41)",
+   "agency": "NIH / NIBIB",
+   "close_date": "2029-09-25",
+   "estimated": false,
+   "award": "Not read during this refresh. Applications at or above $500,000 direct require an NIBIB white paper first",
+   "note": "Posted 15 December 2026. A technology resource centre mechanism rather than a project grant, which is the shape that fits a shared cryo-EM and structural pipeline serving outside users. Relevant now that the department holds two structural groups. The white-paper gate for larger budgets is the binding step and was not read during this refresh.",
+   "url": "https://www.grants.gov/search-results-detail/362722"
   }
  ]
 }

@@ -155,6 +155,44 @@
   "also": []
  },
  {
+  "name": "J. Maximilian Fels, PhD",
+  "group": "Microbiology",
+  "affiliations": [
+   "Microbiology"
+  ],
+  "specialty": "Virology / Translational Control / Structural Biology",
+  "tracks": [
+   "Virology",
+   "Drivers of Microbial Pathogenesis",
+   "Immunology"
+  ],
+  "synopsis": "The Fels Lab studies how viruses reprogram core cellular processes, with an emphasis on protein synthesis. As viruses lack ribosomes, viral translation relies on co-opting host machinery. This dependency is a major driver of virus-host conflict and provides a source of insights into viral replication strategies, host defenses, and non-canonical modes of protein synthesis. Using cryo-EM, mass spectrometry, and ribosome profiling, the lab is generating a structural and functional atlas of how human pathogens remodel host ribosomes. In parallel, the lab uses giant DNA viruses infecting amoebae as a model system of virus-host interactions. By encoding functions long thought restricted to cellular life, such as translation factors, giant DNA viruses serve to expand our view of viral replication strategies. Finally, the lab is identifying antiviral mechanisms in amoebae. The unique evolutionary niche of amoebae and other protists provides a rich source of immune strategies which can then be traced across the tree of life using structural phylogenetics.",
+  "keywords": [
+   "Viral remodeling of ribosome composition and structure.",
+   "Mechanisms of viral translation regulation.",
+   "Use of non-canonical mRNA cap structures.",
+   "Influence of viral antagonism on the evolution of ribosome function.",
+   "Viral homologs of translation factors and aminoacyl-tRNA synthetases.",
+   "Conserved antiviral immune pathways."
+  ],
+  "models": [
+   "Model systems: Human cells; vaccinia virus and vesicular stomatitis virus; recombinant viral protein panels from human pathogens; giant DNA viruses; Acanthamoeba castellanii.",
+   "Focus areas: Virus-ribosome interactions; viral translation; ribosome structures; antiviral immunity.",
+   "Disease relevance: Defining how human pathogens, including poxviruses, herpesviruses, filoviruses, nairoviruses and coronaviruses, exploit protein synthesis, with the aim of revealing new antiviral vulnerabilities. Discovery of innate immune mechanisms that inform our understanding of human immunity."
+  ],
+  "capabilities": [
+   "Cryo-electron microscopy; X-ray crystallography; ribosome profiling; RNA-seq; polysome profiling; in vitro translation; mass spectrometry; viral genetics; mimivirus genetic engineering; knockout and viral protein library screening; recombinant protein expression and purification; differential scanning fluorimetry; viral pseudotype entry assays; viral genome sequencing; protein structure prediction; deep homology searches; structural phylogenetics."
+  ],
+  "complementary": [
+   "Viral control of translation and ribosome biology (Wilson/Mohr)",
+   "Translation control mechanisms (Schneider)",
+   "Innate antiviral immunity (tenOever)",
+   "Cryo-EM and membrane protein structure (Lee)"
+  ],
+  "structured": true,
+  "also": []
+ },
+ {
   "name": "Michael J. Garabedian, PhD",
   "group": "Microbiology",
   "affiliations": [
@@ -190,7 +228,7 @@
    "Inflammation & immunometabolism (Rodriguez)",
    "Multi‑omics integration (Schluter/Shenhav)",
    "Host–pathogen interactions (Weiser/Ratner)",
-   "Signal‑dependent transcription during infection (tenOever/Stapleford)"
+   "Signal‑dependent transcription during infection (tenOever)"
   ],
   "structured": true,
   "also": []
@@ -434,7 +472,7 @@
   ],
   "complementary": [
    "Immune profiling (Duerr/Herati)",
-   "Viral infection models (Stapleford/Landau)",
+   "Viral infection models (Landau)",
    "Therapeutics (Schneider)"
   ],
   "structured": true,
@@ -552,7 +590,6 @@
   ],
   "complementary": [
    "Immune response characterization (Khanna)",
-   "Vector biology (Stapleford)",
    "Bioinformatics (Pironti)",
    "Biomarker discovery (Duerr)",
    "Stress Responses (Andrew Darwin, Heran Darwin, Belasco, Mohr)"
@@ -716,42 +753,6 @@
   "also": []
  },
  {
-  "name": "Kenneth A. Stapleford, PhD",
-  "group": "Microbiology",
-  "affiliations": [
-   "Microbiology"
-  ],
-  "specialty": "Virology / Arbovirology / Viral Evolution",
-  "tracks": [
-   "Drivers of Microbial Pathogenesis",
-   "Vector-borne Diseases",
-   "Virology"
-  ],
-  "synopsis": "The Stapleford Lab investigates the mechanisms of arbovirus infection, replication, and pathogenesis, using viral evolution as a tool to identify determinants of virulence and transmission. By integrating viral genomics, molecular virology, and host–pathogen interaction models, the lab defines how RNA viruses such as chikungunya, dengue, and Zika adapt across mosquito and mammalian hosts. Their work revealed that chikungunya virus (CHIKV) evolves within hosts to alter glycoprotein conformation and receptor engagement, influencing tissue tropism and persistence. They identified MAVS-dependent antiviral signaling as a key barrier preventing chronic cardiac infection, and demonstrated that viral mutations modulate innate immune sensing, replication fidelity, and vector competence. Current efforts focus on linking genetic signatures of viral adaptation to disease outcomes, guiding the development of vaccines and antivirals that account for viral evolution and host variability.",
-  "keywords": [
-   "Mechanisms of arbovirus infection, replication, and pathogenesis.",
-   "Viral evolution as a tool to identify determinants of virulence and transmission.",
-   "Adaptation of chikungunya, dengue, and Zika viruses to mosquito and mammalian hosts.",
-   "Cross-species transmission and emergence of novel arboviral variants.",
-   "Molecular mechanisms governing viral receptor usage, immune evasion, and replication fidelity.",
-   "Host innate immune pathways (e.g., MAVS signaling) that restrict arboviral persistence."
-  ],
-  "models": [
-   "Model systems: Mouse and mosquito infection models; Cell culture systems for arbovirus replication and evolution; Reverse genetics platforms for chikungunya, dengue, and Zika viruses.",
-   "Focus areas: Arbovirus replication and transmission; Pathogenesis in mosquito and mammalian hosts; Viral evolution and adaptation across species; Mechanisms of host restriction and immune evasion.",
-   "Disease relevance: Understanding how evolutionary changes in arboviruses alter virulence, tissue tropism, and transmissibility to inform vaccine and antiviral development."
-  ],
-  "capabilities": [
-   "Plaque assays; RNA extraction and viral load quantification; Viral genome sequencing and phylogenetic analysis; Virus growth kinetics and replication assays; Mouse and mosquito infection models; Infectivity and transmission assays; Reverse genetics and viral mutagenesis; Immunofluorescence and confocal microscopy; Molecular cloning and transfection; Flow cytometry for host immune response profiling; Bioinformatics for viral evolution and population analysis."
-  ],
-  "complementary": [
-   "Immunity to arboviruses (Khanna)",
-   "Translational infection models (Ortigoza)"
-  ],
-  "structured": true,
-  "also": []
- },
- {
   "name": "Benjamin tenOever, PhD",
   "group": "Microbiology",
   "affiliations": [
@@ -785,7 +786,6 @@
   ],
   "complementary": [
    "HIV & restriction factors (Landau)",
-   "Arboviruses (Stapleford)",
    "Pediatric virology (Ratner)",
    "Airway co‑infections (Weiser)",
    "Multi‑omics integration (Schluter/Shenhav)"
@@ -1081,9 +1081,9 @@
  },
  {
   "name": "Jeffrey N. Weiser, MD",
-  "group": "ISG",
+  "group": "Microbiology",
   "affiliations": [
-   "Institute for Systems Genetics (ISG)"
+   "Microbiology"
   ],
   "specialty": "Bacteriology / Immunology",
   "tracks": [
