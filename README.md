@@ -13,6 +13,7 @@ Molecular Pharmacology, and Microbiology.
 | `index.html` | The current slate. Self-contained; no build step, no dependencies. |
 | `opportunities-2027.html` | The 2027 opportunity set and its matched team proposals. |
 | `faculty-profiles.html` | Every intake profile, rendered from `data/faculty_profiles.json`. |
+| `conjectures.html` | Claude Conjectures matched to primary Microbiology faculty, plus how to apply and the searchable catalog, rendered from `data/conjectures.json`. |
 | `data/opportunities_2026.json` | Curated open opportunities with agency, deadline, award size and source URL. |
 | `data/teams_2026.json` | The submissions: title, tier, contact PI, team with roles, aims with named owners, rationale, gating next step. |
 

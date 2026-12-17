@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en" id="top">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Claude Conjectures &mdash; NYU Grossman School of Medicine</title>
+<style>
+:root {
+  --nyu-purple: #4F2C85;
+  --nyu-deep: #2a1a49;
+  --bg-light: #f5f5f7;
+  --card-bg: #ffffff;
+  --border-subtle: #e3e3ee;
+  --text-main: #222222;
+  --text-soft: #56566a;
+  --amber-bg: #fdf6e3;
+  --amber-line: #e6d3a3;
+  --amber-ink: #7a5200;
+  --red-bg: #fdeeeb;
+  --red-line: #e6bcb1;
+  --red-ink: #9a3520;
+  --green-bg: #eef7f0;
+  --green-line: #bcdcc4;
+  --green-ink: #1f6b35;
+}
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  margin: 0; padding: 0; background: var(--bg-light); color: var(--text-main); line-height: 1.55; }
+header { background: #ffffff; color: var(--nyu-purple); padding: 1.1rem 2rem 1rem;
+  border-bottom: 5px solid var(--nyu-purple);
+  display: flex; align-items: center; gap: 1.15rem; flex-wrap: wrap; }
+header .brand { flex: 0 0 auto; display: flex; align-items: center; }
+header .brand img { height: 52px; width: auto; display: block; border-radius: .3rem; }
+header .brand + .titles { border-left: 1px solid var(--border-subtle); padding-left: 1.15rem; }
+header .titles { flex: 1 1 260px; min-width: 0; }
+header h1 { margin: 0; font-size: 1.9rem; color: var(--nyu-purple); }
+header p { margin: .35rem 0 0; color: var(--text-soft); font-size: .95rem; }
+@media (max-width: 560px) {
+  header { gap: .6rem; }
+  header .titles { flex: 1 1 100%; }
+  header .brand + .titles { border-left: 0; padding-left: 0; }
+  header .brand img { height: 40px; }
+  header h1 { font-size: 1.55rem; }
+}
+nav { position: sticky; top: 0; background: #faf7ff; border-bottom: 1px solid #ddd4ff;
+  padding: .45rem 2rem; display: flex; gap: 1rem; flex-wrap: wrap; z-index: 10; }
+nav a { text-decoration: none; color: var(--nyu-purple); font-size: .9rem;
+  padding: .25rem .7rem; border-radius: 999px; font-weight: 500; }
+nav a:hover { background: rgba(79,44,133,.08); }
+nav a.here { background: var(--nyu-purple); color: #fff; }
+main { max-width: 1120px; margin: 0 auto; padding: 2rem 2.25rem 3rem; }
+.card { background: var(--card-bg); border-radius: .9rem; padding: 1.3rem 1.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,.05); border: 1px solid var(--border-subtle); }
+h2 { margin-top: 0; color: var(--nyu-purple); }
+.section-spacer { margin-top: 1.5rem; }
+.lede { max-width: 74ch; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: .75rem; margin-top: 1rem; }
+.stat { border: 1px solid var(--border-subtle); border-radius: .7rem; padding: .7rem .9rem; background: #faf7ff; }
+.stat .k { font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--text-soft); }
+.stat .v { font-size: 1.5rem; font-weight: 700; color: var(--nyu-purple); margin-top: .15rem; }
+.stat .s { font-size: .78rem; color: var(--text-soft); line-height: 1.35; }
+.filters { display: flex; flex-wrap: wrap; gap: .45rem; align-items: center; margin: 1.25rem 0 1rem; }
+.fchip { font: inherit; font-size: .85rem; cursor: pointer; background: #fff; color: var(--nyu-purple);
+  border: 1px solid var(--border-subtle); border-radius: 999px; padding: .3rem .8rem; font-weight: 500; }
+.fchip:hover { border-color: var(--nyu-purple); background: rgba(79,44,133,.05); }
+.fchip[aria-pressed="true"] { background: var(--nyu-purple); border-color: var(--nyu-purple); color: #fff; }
+.fchip .ct { opacity: .65; font-size: .75rem; margin-left: .35rem; }
+.divider { width: 1px; align-self: stretch; background: var(--border-subtle); margin: 0 .3rem; }
+input[type=search] { font: inherit; font-size: .85rem; padding: .35rem .8rem; min-width: 210px;
+  border: 1px solid var(--border-subtle); border-radius: 999px; background: #fff; color: var(--text-main); }
+.foot { margin-top: .95rem; padding-top: .8rem; border-top: 1px solid var(--border-subtle);
+  display: flex; flex-direction: column; gap: .5rem; }
+.foot p { margin: 0; font-size: .84rem; color: var(--text-soft); max-width: 96ch; }
+.foot strong { color: var(--text-main); }
+.gate { background: var(--amber-bg); border-left: 3px solid var(--amber-line);
+  padding: .5rem .7rem; border-radius: .3rem; }
+.gate strong { color: var(--amber-ink); }
+.flag { background: var(--red-bg); border-left: 3px solid var(--red-line);
+  padding: .5rem .7rem; border-radius: .3rem; }
+.flag strong { color: var(--red-ink); }
+.good { background: var(--green-bg); border-left: 3px solid var(--green-line);
+  padding: .5rem .7rem; border-radius: .3rem; }
+.good strong { color: var(--green-ink); }
+table.plain { border-collapse: collapse; width: 100%; }
+table.plain th { text-align: left; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--text-soft); border-bottom: 2px solid var(--border-subtle); padding: .4rem .6rem .4rem 0; }
+table.plain td { padding: .5rem .6rem .5rem 0; border-bottom: 1px solid var(--border-subtle);
+  font-size: .88rem; vertical-align: top; }
+table.plain tr:last-child td { border-bottom: 0; }
+td.nw { white-space: nowrap; width: 1%; font-family: ui-monospace, Menlo, monospace; font-size: .8rem; }
+.sub { color: var(--text-soft); font-size: .82rem; }
+.sub2 { display: block; margin-top: .15rem; font-size: .82rem; color: var(--text-soft); max-width: 76ch; }
+.tablewrap { overflow-x: auto; }
+.none { padding: 2.5rem; text-align: center; color: var(--text-soft); }
+footer { border-top: 1px solid #ddd4ff; padding: 1rem 2rem; background: #faf7ff;
+  font-size: .8rem; color: #555; text-align: center; }
+
+/* page-specific */
+.cnum { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .82rem;
+  font-weight: 700; color: #fff; background: var(--nyu-purple); border-radius: .35rem;
+  padding: .1rem .45rem; text-decoration: none; white-space: nowrap; }
+a.cnum:hover { background: var(--nyu-deep); }
+.fac { margin-bottom: 1.15rem; padding-bottom: 1.1rem; border-bottom: 1px solid var(--border-subtle); }
+.fac:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+.fachead { display: flex; flex-wrap: wrap; align-items: baseline; gap: .6rem; }
+.fachead h3 { margin: 0; font-size: 1.12rem; color: var(--nyu-deep); }
+.tier { font-size: .66rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase;
+  border-radius: 999px; padding: .16rem .55rem; border: 1px solid var(--border-subtle);
+  color: var(--text-soft); background: #faf7ff; }
+.tier.t-strong { color: var(--green-ink); background: var(--green-bg); border-color: var(--green-line); }
+.tier.t-narrow { color: var(--amber-ink); background: var(--amber-bg); border-color: var(--amber-line); }
+.tier.t-none { color: var(--red-ink); background: var(--red-bg); border-color: var(--red-line); }
+.facwhy { margin: .4rem 0 0; font-size: .85rem; color: var(--text-soft); max-width: 92ch; }
+ul.hits { list-style: none; margin: .7rem 0 0; padding: 0; }
+ul.hits li { display: grid; grid-template-columns: 3rem 1fr; gap: .6rem;
+  padding: .4rem 0; border-bottom: 1px dotted var(--border-subtle); align-items: start; }
+ul.hits li > span:first-child { justify-self: start; }
+ul.hits li:last-child { border-bottom: 0; }
+ul.hits .ht { font-size: .88rem; line-height: 1.4; }
+ul.hits .ht b { font-weight: 600; }
+ul.hits .ht span { display: block; margin-top: .12rem; font-size: .81rem; color: var(--text-soft); max-width: 86ch; }
+.steps { counter-reset: s; list-style: none; margin: 1rem 0 0; padding: 0; }
+.steps li { counter-increment: s; position: relative; padding: 0 0 .8rem 2.1rem; }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: .05rem;
+  width: 1.5rem; height: 1.5rem; border-radius: 999px; background: var(--nyu-purple); color: #fff;
+  font-size: .78rem; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.steps li b { display: block; font-size: .92rem; }
+.steps li span { display: block; font-size: .85rem; color: var(--text-soft); max-width: 88ch; margin-top: .1rem; }
+.linkrow { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: 1rem; }
+.linkrow a { font-size: .82rem; font-weight: 600; text-decoration: none; color: var(--nyu-purple);
+  background: #f3edfb; border: 1px solid #d9c9f2; border-radius: 999px; padding: .3rem .85rem; }
+.linkrow a:hover { background: #e9dcf8; }
+.cat tbody tr.bt td { background: #fcfbff; }
+.badge { font-size: .64rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+  border-radius: .3rem; padding: .1rem .4rem; border: 1px solid var(--border-subtle);
+  color: var(--text-soft); background: #fbfbfd; white-space: nowrap; margin-left: .35rem; }
+.badge.b-finding { color: var(--green-ink); background: var(--green-bg); border-color: var(--green-line); }
+.badge.b-testing { color: var(--amber-ink); background: var(--amber-bg); border-color: var(--amber-line); }
+.catsec { font-size: .78rem; color: var(--text-soft); white-space: nowrap; }
+</style>
+</head>
+<body>
+
+<header>
+  <span class="brand"><img src="assets/nyulh-logo.png" alt="NYU Langone Health"
+    onerror="this.parentNode.remove()" /></span>
+  <span class="titles">
+    <h1>Claude Conjectures</h1>
+    <p>Candidate discoveries in biology matched to Department of Microbiology faculty</p>
+  </span>
+</header>
+
+<nav>
+  <a href="index.html">Faculty grants</a>
+  <a href="opportunities-2027.html">Opportunities 2027</a>
+  <a href="#top" class="here">Conjectures</a>
+  <a href="fellowships.html">Postdoc fellowships</a>
+  <a href="grad-fellowships.html">Grad fellowships</a>
+  <a href="faculty-profiles.html">Faculty profiles</a>
+  <a href="#apply">How to apply</a>
+  <a href="#catalog">Catalog</a>
+</nav>
+
+<main>
+
+  <section class="card">
+    <h2>An open catalog of candidate discoveries, with funding attached</h2>
+    <p class="lede">Anthropic published 270 conjectures in biology on 17 December 2026, each supported by
+      evidence from public genomic data and the literature but not confirmed experimentally. Grants of up to
+      $100 million in total are available to academic and nonprofit labs that design and run the experiments.
+      Roughly 90 of the 270 land somewhere in this department. The matches below are the ones worth acting on.</p>
+
+    <div class="stats">
+      <div class="stat"><div class="k">Catalog</div><div class="v">270</div>
+        <div class="s">conjectures, 4 already supported by preliminary lab evidence</div></div>
+      <div class="stat"><div class="k">Per accepted project</div><div class="v">$220k</div>
+        <div class="s">$120,000 cash plus $100,000 in Claude credits</div></div>
+      <div class="stat"><div class="k">Faculty reviewed</div><div class="v">22</div>
+        <div class="s">every primary Microbiology appointment</div></div>
+      <div class="stat"><div class="k">Reach three or more labs</div><div class="v">7</div>
+        <div class="s">coordinate these before anyone files</div></div>
+      <div class="stat"><div class="k">Review opens</div><div class="v">Jan</div>
+        <div class="s">first week, no fixed deadline, rolling after that</div></div>
+    </div>
+
+    <div class="foot">
+      <p class="good"><strong>Eligibility is settled.</strong> Applicants must be at an academic or nonprofit
+        institution with its approval, and must have Claude access through Claude Enterprise or a Team plan.
+        NYU Langone Health now holds an Anthropic Enterprise license, so that requirement is met.</p>
+      <p class="flag"><strong>One grant per conjecture.</strong> A conjecture that two of our labs file against
+        separately will fund at most one of them. Seven entries reach three or more labs here, so those need a
+        single named lead before anything goes in.</p>
+    </div>
+  </section>
+
+  <section class="card section-spacer" id="apply">
+    <h2>How to apply</h2>
+    <p class="lede">Applications are open now. There is no fixed deadline, but review begins in the first week
+      of January and each conjecture is awarded only once, so early matters more than usual.</p>
+
+    <ol class="steps">
+      <li><b>Pick one conjecture and read its evidence page in full</b>
+        <span>Every entry in the catalog below links to its own page, which carries the supporting evidence,
+        the figures, the data sources used, and suggested follow-ups. Check whether the entry is already flagged
+        as being tested, which 18 of the 270 are.</span></li>
+      <li><b>Check that nobody else here is filing against the same entry</b>
+        <span>One grant per conjecture. Anthropic may also limit how many applications come from a single
+        researcher or organization, so departmental coordination protects everyone's odds.</span></li>
+      <li><b>Confirm institutional approval</b>
+        <span>The application requires your institution's approval. Claude access through the NYU Langone
+        Enterprise license satisfies the platform requirement.</span></li>
+      <li><b>Apply using the form on that conjecture's own page</b>
+        <span>There is no central application. Each conjecture page in the catalog carries its own form.
+        Researchers holding related unpublished data, or who have already worked on a similar idea, are
+        explicitly encouraged to say so.</span></li>
+      <li><b>Plan to share results within six months</b>
+        <span>Grantees are asked to publish results publicly within six months, including null results. Labs
+        design their own experiments and own the results outright, and Anthropic has no say over what is
+        published. Sharing progress within six months also opens the door to applying for further funding.</span></li>
+    </ol>
+
+    <div class="linkrow">
+      <a href="https://conjectures.claude.com/" target="_blank" rel="noopener">Catalog and application forms</a>
+      <a href="https://conjectures.claude.com/grants-faq" target="_blank" rel="noopener">Grants FAQ</a>
+      <a href="https://conjectures.claude.com/grant-terms" target="_blank" rel="noopener">Grant program terms</a>
+      <a href="https://www.anthropic.com/conjectures" target="_blank" rel="noopener">Program announcement</a>
+      <a href="https://www.anthropic.com/news/life-sciences-verification-program" target="_blank" rel="noopener">Life Sciences Verification Program</a>
+      <a href="https://claude.com/programs/team-plan-for-scientists" target="_blank" rel="noopener">Team plan for scientists</a>
+    </div>
+
+    <div class="foot">
+      <p class="gate"><strong>On the award itself.</strong> An accepted project receives an initial $120,000 in
+        cash, of which up to $20,000 covers indirect costs, plus $100,000 in Claude credits through the AI for
+        Science program. Where an institution requires less than $20,000 for indirects, the remainder can go to
+        the research. Labs may apply for more than one award.</p>
+    </div>
+  </section>
+
+  <section class="card section-spacer" id="shared">
+    <h2>Entries that reach several labs</h2>
+    <p class="lede">These seven are the coordination problem. Each one matches three or more primary
+      Microbiology faculty, and only one application per entry can be funded.</p>
+    <div class="tablewrap">
+      <table class="plain">
+        <thead><tr><th>Entry</th><th>Claim</th><th>Reaches</th></tr></thead>
+        <tbody>
+          <tr><td class="nw"><a class="cnum" href="https://conjectures.claude.com/c/26" target="_blank" rel="noopener">26</a></td>
+            <td>Human cells religate mRNAs that RNase L has cleaved, and ribosomes translate across the new junctions, making peptides the genome does not encode</td>
+            <td class="sub">Belasco, Mohr, Schneider, Wilson, Ortigoza</td></tr>
+          <tr><td class="nw"><a class="cnum" href="https://conjectures.claude.com/c/144" target="_blank" rel="noopener">144</a></td>
+            <td>Intronless human HSP70 mRNA is trans-spliced onto transcripts of hundreds of distant genes in stressed cells, donating most of its coding sequence</td>
+            <td class="sub">Mohr, Schneider, Wilson, Belasco</td></tr>
+          <tr><td class="nw"><a class="cnum" href="https://conjectures.claude.com/c/279" target="_blank" rel="noopener">279</a></td>
+            <td>The immunity-related GTPases, the interferon-induced effectors that rupture pathogen vacuoles, descend from a protein family found in at least 15 bacterial phyla</td>
+            <td class="sub">Khanna, Landau, Rodriguez</td></tr>
+          <tr><td class="nw"><a class="cnum" href="https://conjectures.claude.com/c/112" target="_blank" rel="noopener">112</a></td>
+            <td>Horse gut bacteria encode and export near-exact fragments of host IgA and its transport receptor pIgR, with codon usage that rules out contamination</td>
+            <td class="sub">Ratner, Weiser, Ortigoza</td></tr>
+          <tr><td class="nw"><a class="cnum" href="https://conjectures.claude.com/c/9" target="_blank" rel="noopener">9</a></td>
+            <td>A gut bacterium varies one surface protein segment by accurately copying about 80 stored templates, rather than by reverse transcriptase error</td>
+            <td class="sub">Pironti, Ratner, Weiser</td></tr>
+          <tr><td class="nw"><a class="cnum" href="https://conjectures.claude.com/c/131" target="_blank" rel="noopener">131</a></td>
+            <td>CRISPR arrays in mouth and nose bacteria carry spacers matching the animal host's own chromosomes, in an order that may record successive contacts</td>
+            <td class="sub">Schluter, Shenhav, Weiser</td></tr>
+          <tr><td class="nw"><a class="cnum" href="https://conjectures.claude.com/c/68" target="_blank" rel="noopener">68</a></td>
+            <td>Four closed phage genomes each carry a complete 16S rRNA gene, implying hybrid ribosomes with phage rRNA in one subunit and host rRNA in the other</td>
+            <td class="sub">Fels, Mohr</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="foot">
+      <p>Entry 26 is the one to read first. It rests on a reanalysis of public RNA-seq and ribosome profiling
+        from A549 cells, which makes it unusually cheap to pursue, and it sits inside four labs at once.</p>
+    </div>
+  </section>
+
+  <section class="card section-spacer" id="matches">
+    <h2>Best matches by faculty</h2>
+    <p class="lede">Every primary Microbiology appointment, reviewed against all 270 entries. Fit is marked
+      honestly. Where the catalog has little or nothing for a lab, it says so rather than padding the list.</p>
+
+    <div class="filters">
+      <button class="fchip" data-tier="all" aria-pressed="true">All faculty</button>
+      <button class="fchip" data-tier="strong" aria-pressed="false">Strong fit</button>
+      <button class="fchip" data-tier="narrow" aria-pressed="false">Narrow fit</button>
+      <button class="fchip" data-tier="none" aria-pressed="false">No strong match</button>
+      <span class="divider"></span>
+      <input type="search" id="fq" placeholder="Filter by name or topic" aria-label="Filter faculty" />
+    </div>
+
+    <div id="faclist"></div>
+    <div class="none" id="facnone" style="display:none">No faculty match that filter.</div>
+  </section>
+
+  <section class="card section-spacer" id="catalog">
+    <h2>The full catalog</h2>
+    <p class="lede">All 270 conjectures, searchable. Filter by section, or search titles, summaries and topic
+      tags. Every number links to its evidence page and application form.</p>
+
+    <div class="filters" id="catfilters">
+      <button class="fchip" data-sec="all" aria-pressed="true">All sections</button>
+      <span class="divider"></span>
+      <input type="search" id="cq" placeholder="Search 270 conjectures" aria-label="Search catalog" />
+    </div>
+    <div class="filters" style="margin-top:-.4rem">
+      <button class="fchip" data-flag="all" aria-pressed="true">Everything</button>
+      <button class="fchip" data-flag="finding" aria-pressed="false">Findings only</button>
+      <button class="fchip" data-flag="testing" aria-pressed="false">Already being tested</button>
+      <button class="fchip" data-flag="open" aria-pressed="false">Not yet being tested</button>
+    </div>
+
+    <p class="sub" id="catcount"></p>
+    <div class="tablewrap">
+      <table class="plain cat">
+        <thead><tr><th>No.</th><th>Conjecture</th><th>Section</th></tr></thead>
+        <tbody id="catbody"></tbody>
+      </table>
+    </div>
+    <div class="none" id="catnone" style="display:none">Nothing matches that search.</div>
+  </section>
+
+  <section class="card section-spacer" id="method">
+    <h2>Method and caveats</h2>
+    <div class="foot" style="margin-top:0;padding-top:0;border-top:0">
+      <p class="flag"><strong>None of this is peer reviewed.</strong> Anthropic states that the text and figures
+        on each conjecture page are AI-generated and revised by its scientists, and that the conjectures are
+        supported by strong evidence but unconfirmed by experiment. Some will not hold up. Treat every entry as
+        a lead, not a result.</p>
+      <p><strong>Already in play.</strong> 18 of the 270 are flagged as being tested by a group already, and 4
+        are labeled findings rather than conjectures, meaning preliminary lab evidence already supports them.
+        Check an entry's own page before committing to it.</p>
+      <p><strong>How these matches were made.</strong> Each of the 270 entries was read against the lab profiles
+        held on this site, which carry a synopsis, keywords, capabilities and model systems for every primary
+        Microbiology appointment. A lexical scoring pass was run first as a recall check and then discarded,
+        because it produced too many false matches to rely on. Final selection and the fit labels are editorial.</p>
+      <p><strong>Who is covered.</strong> The 22 faculty whose sole departmental affiliation is Microbiology.
+        Joint appointments whose primary home is another department are not included, so Paolo Mita is absent
+        despite relevant work on LINE-1 retrotransposons. Kenneth Stapleford is no longer at NYU.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  Claude Conjectures &middot; AI Grant and Collaboration Initiative &middot; NYU Grossman School of Medicine
+</footer>
+
+<script>
+var FACULTY = [
+  ["Joel Belasco","strong","Bacterial mRNA decay, 5-prime caps, RNase E and RppH. The catalog's cut-and-reseal entries are the decay question run backwards.",[
+    [26,"Religation of RNase L-cleaved mRNA in human cells, with ribosomes reading across the new junctions."],
+    [186,"Four molds cleave mRNA at one bond of the motif AUACGUU and circularize the upstream fragment, with almost no cutting at nearby control sites."],
+    [258,"Algal RNA viruses encode RNases that cut at trinucleotides their own genomes nearly lack, which is self-sparing specificity."],
+    [69,"EndA and RtcB, the tRNA-splicing enzymes, may also splice many mRNAs in Asgard archaea."]]],
+  ["Andrew Darwin","strong","Pseudomonas cell envelope, CtpA and Prc proteases, autolysin regulation.",[
+    [65,"A five-residue repeat may mark protease cleavage sites in large Omnitrophales proteins, recurring far beyond chance and depleted inside folded domains."],
+    [170,"A protein predicted to lack one beta strand is completed in trans by dozens of exported proteins ending in that strand."],
+    [295,"Membrane proteins from bacteria that have lost SRP still need it in a heterologous host, which is a clean expression test."],
+    [136,"Site-specific iodination of tryptophan and phenylalanine in exported bacterial proteins."]]],
+  ["Heran Darwin","strong","Mycobacterial Pup-proteasome system, PafA and Dop, proteostasis and redox chaperones.",[
+    [163,"YgiC and YjfC ligases add a spermidine-containing group to the C-terminal tail of a neighbor-encoded protein, with unidentified added mass in public mass spectra. A bacterial protein-tagging ligase hunting its natural substrate."],
+    [156,"The Arisong noncoding RNA forms a ribonucleoprotein with a protein carrying both an E2 domain and a ligase-like fold, so a tagging enzyme would have an RNA subunit."],
+    [272,"Array-less mycobacterial CRISPR systems encode a guide RNA targeting their own plasmids, in her organisms."],
+    [136,"Iodination of aromatic residues in bacterial proteins."]]],
+  ["Ralf Duerr","strong","MPXV, SARS-CoV-2, influenza and HIV immunity, viral evolution and antibody durability.",[
+    [111,"About a quarter of IgG transcripts in one common hippo come from a gene that has lost CH1, the domain that binds light chains. A second independent origin of heavy-chain-only antibodies outside camelids."],
+    [79,"Ten deep-sea bristlemouth fishes carry one heavy and one light chain gene, both already joined, close to the floor of antibody diversity."],
+    [182,"A giant virus appears to run two genetic codes with mutually exclusive stop codons, switching between them during infection."],
+    [220,"An 89-codon retroviral reading frame stays open in 158 of 160 monkey and ape species and is translated by human ribosomes."]]],
+  ["Max Fels","strong","The richest match in the department by a wide margin. Viral translation, ribosome remodeling, non-canonical caps, giant DNA viruses and amoebal antiviral immunity.",[
+    [68,"Phages supplying their own 16S rRNA, giving hybrid ribosomes. His atlas of remodelled ribosomes, found in nature."],
+    [182,"Two genetic codes in one giant virus genome, with a code switch during infection."],
+    [29,"Viral tRNAs with two anticodon-like loops reading 8 to 16 nucleotides as a single codon, recognizing a stretch by both ends."],
+    [44,"At least 247 natural genes, some from giant viruses, fuse long zinc-finger arrays to a predicted nuclease."],
+    [39,"Mucorales molds inheriting a giant-virus genome split into hundreds of extrachromosomal DNAs, still encoding the polymerase that transcribes it."],
+    [265,"Gut phages encoding a second initiator tRNA that starts translation at AGG."],
+    [81,"A divergent aspartyl-tRNA synthetase paired with a UAG-matching tRNA, next to a gene carrying 11 to 20 in-frame stops."]]],
+  ["Michael Garabedian","none","Nuclear receptors, androgen and glucocorticoid signalling, cofactors and post-translational modifications. The catalog is overwhelmingly microbial and comparative genomics, and nothing in it engages this work directly. Three human-biology entries are listed only because they are the nearest thing present, not because they are a fit.",[
+    [292,"Human ERFAD, known for protein degradation, may also brominate tryptophan, and could be the source of a blood metabolite linked to kidney disease progression."],
+    [281,"A common frameshift allele in the human reference reduces and shortens long sarcalumenin, which splicing partly bypasses."],
+    [25,"LINC03112, annotated noncoding, carries a 42-residue reading frame identical from humans to zebrafish."]]],
+  ["Ramin Herati","strong","Tfh and CD4 T cells, humoral immunity, checkpoint signalling and immune imprinting.",[
+    [252,"PD-1 is disrupted in all 124 genotyped Sunda pangolins and in three jerboa species, lost twice independently. A lifelong natural checkpoint knockout, with an obvious line to blockade toxicity."],
+    [111,"Hippo heavy-chain-only IgG lacking CH1."],
+    [207,"An extra V-D-J locus in sharks of five orders may encode a fifth T-cell receptor chain beyond alpha, beta, gamma and delta."],
+    [8,"Lamprey antibody-producing cells routinely lose heterozygosity from VLRB out to the telomere."],
+    [38,"Hummingbirds may lack both MHC class I presentation and CD8 T cells."]]],
+  ["Kamal Khanna","strong","Tissue myeloid cells, NAMs, type I interferon and IL-10, respiratory virus and sepsis.",[
+    [279,"Immunity-related GTPases, the interferon-induced effectors that rupture pathogen-containing vacuoles, with at least 317 relatives across 15 bacterial phyla. The macrophage effector arm, with the same ancestry story as cGAS and STING."],
+    [166,"Most mosses and some hornworts carry an inflammasome-like module in which an NLR-fused caspase cleaves gasdermin, a pathway thought absent from plants."],
+    [317,"Thoeris antiphage systems cleaving NAD+ with a homolog of the fungal cell-death domain HET, the same chemistry as SARM1 and plant TIRs."],
+    [278,"Zalpha domains in bacterial Zorya proteins sensing left-handed Z-DNA as a sign of infection."]]],
+  ["Nathaniel Landau","strong","Viral entry and restriction, APOBEC3, SAMHD1 and MX2, lentiviral and AAV vectors, receptor decoys.",[
+    [318,"One marine algal mRNA encodes a DNA deaminase, a uracil-DNA glycosylase and zinc fingers together, the architecture engineers assemble to build base editors. Natural APOBEC-plus-UNG targeting."],
+    [279,"Restriction-factor ancestry, with immunity-related GTPases tracing to bacteria."],
+    [220,"A retained retroviral reading frame translated by human ribosomes across 158 of 160 primates."],
+    [300,"LINE-1 copying mature egg piRNAs into primate and guinea pig genomes, with thousands of piRNA-sized inserts in mouse lemur."],
+    [304,"ADAR edits surviving as A-to-G DNA changes in human retrocopies, clustered where the mRNA folds into an Alu hairpin."]]],
+  ["James Lee","strong","Structural biology of host-pathogen interactions, membrane proteins, TAP and bacterial ABC transporters, cryo-EM.",[
+    [208,"An uncharacterized bacterial membrane protein family and Orai are reciprocal best matches in profile-profile searches, with most of the bacterial proteins lacking Orai's calcium-selecting glutamate. An ancestry question cryo-EM can settle."],
+    [271,"Cnidarian glutamate-receptor relatives carrying a potassium selectivity filter, which would be a ligand-gated potassium channel built from an excitatory receptor."],
+    [295,"Membrane proteins from SRP-less bacteria still requiring SRP when expressed elsewhere."],
+    [170,"A naturally split jelly-roll domain completed by partner proteins that end in the missing strand."],
+    [293,"Eukaryote-like tubulins of a marine bacterium folding without the chaperonin CCT."]]],
+  ["Ian Mohr","strong","Post-transcriptional control in infection, m6A, ribosome biogenesis, translation initiation and HSV latency.",[
+    [144,"HSP70, a single-exon mRNA, joined to other transcripts at its 601st codon in stressed cell lines, with splicing hallmarks at the junctions. Stress, chaperone induction and an unexplained RNA joining event in one place."],
+    [68,"Phage-supplied 16S rRNA and hybrid ribosomes."],
+    [26,"Religation of RNase L-cleaved mRNA, with ribosomes reading across the new junctions."],
+    [224,"Mitochondrial ribosomes of foraminifer-like protists bypassing up to about 50 unspliced inserts in a single gene, alongside entry 222 on ribosomes bypassing hairpin inserts in marine SAR11 bacteria."],
+    [169,"A herpesvirus donating one exon to roughly 1,100 host splice acceptors."]]],
+  ["Mila Ortigoza","narrow","Respiratory virus transmission and pathogenesis, neonatal mouse models, sialic acid receptor biology. The overlap is real but runs through mucosal surfaces rather than transmission, so it is narrower than most in the department.",[
+    [26,"Religation of RNase L-cleaved mRNA, demonstrated in A549 cells, which is an antiviral effector with an output nobody expected."],
+    [131,"Mucosal bacteria carrying CRISPR spacers from the animal host's chromosomes, found in cat mouth and nose samples."],
+    [112,"Gut bacteria exporting near-exact fragments of host IgA and pIgR, which could act as decoys in IgA-rich mucus."]]],
+  ["Alejandro Pironti","strong","Antimicrobial resistance genomics, quorum sensing, S. aureus, machine learning for resistance prediction.",[
+    [9,"One culture held about 80 versions of a surface protein segment, each a near-exact copy of a different stored template. Variation from a template library rather than reverse transcriptase error, which is a mechanism of phase variation nobody has described."],
+    [95,"A diversity-generating retroelement in equid gut bacteria randomizing an entire exported peptide, in length as well as sequence, while sparing its export leader."],
+    [128,"An Alistipes reverse transcriptase recopying surface-gene 3-prime ends in place, with no separate template found."],
+    [11,"An unidentified DNA modification at RGATCY in Bacteroides carrying a predicted defense cassette, possibly putting guanine alongside adenine and cytosine as a methylated base."],
+    [280,"A bacterial PurZ homolog making 2-aminoadenine for antiphage defense, in bacteria from at least 11 phyla."]]],
+  ["Adam Ratner","strong","Group B Streptococcus and S. aureus, capsule, adhesins and leukocidins, neonatal colonization.",[
+    [112,"Resident gut bacteria encoding longer, near-exact fragments of host IgA and its transport receptor, with different codon usage arguing against contamination. Mimicry well past the short motifs known from pathogens."],
+    [9,"Accurate template copying as a source of surface protein variation."],
+    [95,"A whole exported peptide randomized behind a conserved leader, with some products possibly acting against competitors."],
+    [245,"Vertically inherited phage terminases moving fixed-length chromosomal fragments between cells across many phyla."]]],
+  ["Ana Rodriguez","strong","Malaria pathogenesis, blood-brain barrier disruption, mitochondrial stress and autoantibodies.",[
+    [101,"Toxoplasma may lower its minimum intron length in early oocysts, so about 200 genes, several of them meiotic, splice in oocysts but almost never during asexual growth. One genome reading two ways by life stage, in the nearest relative to her parasite."],
+    [279,"Immunity-related GTPases, the effectors that rupture Toxoplasma-containing vacuoles, traced to bacteria."],
+    [142,"Hematodinium, a parasitic dinoflagellate, using the plant pentatricopeptide code to pick adenosines for mitochondrial editing."],
+    [86,"Amoebophrya-like protists reading some UAG stops as alanine and skipping the next nucleotide."],
+    [292,"A human flavoprotein as the possible source of a blood metabolite tied to kidney disease progression, which is a biomarker route."]]],
+  ["Jonas Schluter","strong","Microbiome ecology and evolution, host-microbiota interactions, phage-bacterium dynamics, computational modeling.",[
+    [110,"Gut Clostridia acquiring genes by reverse transcribing whole mRNAs, with three of ten traced copies spanning a complete transcript from start site to terminator. Horizontal transfer that bypasses DNA entirely."],
+    [245,"Inherited phage terminases acting as gene transfer agents across many phyla, with capsid capacity apparently setting fragment length in gut bacteria."],
+    [131,"CRISPR arrays recording contacts with host DNA in an order that may be readable."],
+    [218,"Prophage-encoded CRISPR arrays without cas genes, turning host type III systems against competing phages, including spacers that match the prophage carrying them."],
+    [291,"Gut Clostridia losing release factor 1 and reassigning UAG to glutamate, with dozens to hundreds of in-frame UAG codons in conserved genes."]]],
+  ["Robert Schneider","strong","mRNA stability and translation in cancer and immunity, eIF4E and DAP5, m6A, muscle regeneration.",[
+    [281,"A common human allele frameshifts long sarcalumenin, a sarcoplasmic reticulum calcium protein, and splicing partly bypasses it, so homozygotes would make less of it and mostly without one internal segment. Muscle biology plus an RNA-level workaround for a DNA defect."],
+    [26,"Religated mRNA translated into peptides the genome does not encode, with a speculative line to T cell antigens."],
+    [144,"HSP70 mRNA trans-spliced onto hundreds of transcripts under stress."],
+    [322,"MITD1, an ESCRT-III binding protein, implicated in motif-specific mRNA excision in human cells, with supporting variant evidence in cattle and hens."],
+    [25,"A human lncRNA whose short reading frame has barely changed since humans and fishes diverged."]]],
+  ["Liat Shenhav","strong","Machine learning for microbiome and multi-omics data, early-life and milk microbiome, time-series modeling.",[
+    [131,"Spacers added sequentially as a heritable record of contact with different DNA sources, which is microbial source tracking written into the genome rather than inferred from it."],
+    [255,"A dense cytosine modification in several branches of uncultured gut Gubaphages causing Nanopore to misread more than a third of their cytosines. A systematic error in any model trained on gut phage reads."],
+    [90,"Gut phages spacing modifications along one strand through synonymous codon choice, with sequencing errors peaking at GG."],
+    [290,"Public MC38 stocks apparently covering at least four unrelated tumors, which is a reference-data integrity problem."]]],
+  ["Bo Shopsin","strong","MRSA adaptation and persistence, S. aureus population genetics, prophage methyltransferases, outbreak genomics.",[
+    [6,"A short protein repeat in phage Dam-related methyltransferases may specify the target sequence, one amino acid per base, with modification evident in native but not amplified DNA. His prophage methyltransferase work with a predictive code attached."],
+    [129,"The plasmid repressor Upf31 binding one site and methylating a base a fixed distance outside it, so one recognized sequence would yield many methylated ones."],
+    [11,"An unidentified DNA modification at RGATCY in Bacteroides, possibly on guanine."],
+    [12,"A gut phage recombinase shuffling five nonidentical repeats into 115 of the 120 possible orders, all in frame."],
+    [255,"Modification-driven sequencing error in uncultured phages, relevant to any methylation call made from Nanopore data."]]],
+  ["Benjamin tenOever","strong","Innate antiviral immunity, RNA-based defense systems, ADAR and L7Ae biology, programmable RNA and vector platforms.",[
+    [304,"ADAR edits fixed as DNA changes in human retrocopies, clustered at Alu hairpins."],
+    [278,"ADAR1-like Zalpha domains in bacterial antiphage proteins sensing Z-DNA."],
+    [155,"Dinoflagellate nuclear genomes encoding a native family of prokaryotic-type Argonautes, with introns in 11 of 13 gene models arguing against contamination."],
+    [1,"Stalked ciliates splicing arrays of 1- and 2-nucleotide exons, with up to 99 introns removed in a row."]]],
+  ["Jeffrey Weiser","strong","Pneumococcal colonization and transmission, capsule, bacteriocin competition, neuraminidase and mucus remodeling.",[
+    [112,"Bacterial mimicry of host IgA and pIgR at a colonized mucosal surface."],
+    [9,"Accurate template copying as a source of surface protein variation."],
+    [95,"A whole exported peptide randomized by a diversity-generating retroelement, with some variants possibly acting against competing bacteria, which reads like bacteriocin competition by another route."],
+    [131,"Upper respiratory tract bacteria carrying host-derived CRISPR spacers."]]],
+  ["Angus Wilson","strong","The closest match after Fels. HSV latency and reactivation, viral manipulation of host RNA processing, spatial transcriptomics.",[
+    [169,"An alloherpesvirus of the bichir donating one exon to about 1,100 host splice acceptors across 18 chromosomes, by trans-splicing rather than by integration. A herpesvirus rewriting host mRNAs wholesale, which is his question with a different virus."],
+    [85,"Toti-like double-stranded RNA viruses whose RNA appears to reach the nucleus and pick up host exons, against the assumption that they transcribe only in cytoplasmic particles."],
+    [100,"Plant double-stranded RNA viruses with introns the host spliceosome removes, implying either a hidden nuclear stage or splicing outside the nucleus."],
+    [144,"HSP70 mRNA trans-spliced onto hundreds of transcripts in stressed cells."],
+    [26,"Religation of RNase L-cleaved mRNA."]]]
+];
+
+var TIERLABEL = { strong: "Strong fit", narrow: "Narrow fit", none: "No strong match" };
+
+function esc(s) {
+  return String(s).replace(/[&<>"]/g, function (c) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+  });
+}
+/* Anthropic's titles and summaries use *asterisks* for italicised species names. */
+function md(s) {
+  return esc(s).replace(/\*([^*]+)\*/g, "<em>$1</em>");
+}
+function cnum(n) {
+  return '<a class="cnum" href="https://conjectures.claude.com/c/' + n +
+    '" target="_blank" rel="noopener">' + n + "</a>";
+}
+
+/* ---- faculty matches ---- */
+(function () {
+  var host = document.getElementById("faclist");
+  var noneBox = document.getElementById("facnone");
+  var html = FACULTY.map(function (f, i) {
+    var hits = f[3].map(function (h) {
+      return '<li><span>' + cnum(h[0]) + '</span><span class="ht">' + esc(h[1]) + "</span></li>";
+    }).join("");
+    return '<div class="fac" data-i="' + i + '" data-tier="' + f[1] + '">' +
+      '<div class="fachead"><h3>' + esc(f[0]) + "</h3>" +
+      '<span class="tier t-' + f[1] + '">' + TIERLABEL[f[1]] + "</span></div>" +
+      '<p class="facwhy">' + esc(f[2]) + "</p>" +
+      '<ul class="hits">' + hits + "</ul></div>";
+  }).join("");
+  host.innerHTML = html;
+
+  var blocks = [].slice.call(host.querySelectorAll(".fac"));
+  var tier = "all", q = "";
+  function hay(i) {
+    var f = FACULTY[i];
+    return (f[0] + " " + f[2] + " " + f[3].map(function (h) { return h[0] + " " + h[1]; }).join(" ")).toLowerCase();
+  }
+  function apply() {
+    var shown = 0;
+    blocks.forEach(function (b) {
+      var i = +b.getAttribute("data-i");
+      var ok = (tier === "all" || b.getAttribute("data-tier") === tier) &&
+               (!q || hay(i).indexOf(q) !== -1);
+      b.style.display = ok ? "" : "none";
+      if (ok) shown++;
+    });
+    noneBox.style.display = shown ? "none" : "";
+  }
+  document.querySelectorAll('.fchip[data-tier]').forEach(function (b) {
+    b.addEventListener("click", function () {
+      document.querySelectorAll('.fchip[data-tier]').forEach(function (x) {
+        x.setAttribute("aria-pressed", String(x === b));
+      });
+      tier = b.getAttribute("data-tier");
+      apply();
+    });
+  });
+  document.getElementById("fq").addEventListener("input", function (ev) {
+    q = ev.target.value.trim().toLowerCase();
+    apply();
+  });
+})();
+
+/* ---- searchable catalog ---- */
+fetch("data/conjectures.json")
+  .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(function (rows) {
+    var body = document.getElementById("catbody");
+    var noneBox = document.getElementById("catnone");
+    var countEl = document.getElementById("catcount");
+    var secs = {};
+    rows.forEach(function (r) { secs[r.s] = (secs[r.s] || 0) + 1; });
+    var secNames = Object.keys(secs).sort(function (a, b) { return secs[b] - secs[a]; });
+
+    var fbar = document.getElementById("catfilters");
+    var allBtn = fbar.querySelector('.fchip[data-sec="all"]');
+    allBtn.innerHTML = 'All sections <span class="ct">' + rows.length + "</span>";
+    secNames.forEach(function (s) {
+      var b = document.createElement("button");
+      b.className = "fchip";
+      b.setAttribute("data-sec", s);
+      b.setAttribute("aria-pressed", "false");
+      b.innerHTML = esc(s) + ' <span class="ct">' + secs[s] + "</span>";
+      fbar.insertBefore(b, fbar.querySelector(".divider"));
+    });
+
+    body.innerHTML = rows.map(function (r) {
+      var badge = "";
+      if (r.st === "finding") badge += '<span class="badge b-finding">Finding</span>';
+      if (r.bt) badge += '<span class="badge b-testing">Being tested</span>';
+      return '<tr data-n="' + r.n + '" data-sec="' + esc(r.s) + '"' + (r.bt ? ' class="bt"' : "") + ">" +
+        '<td class="nw">' + cnum(r.n) + "</td>" +
+        "<td><b>" + md(r.t) + "</b>" + badge +
+        (r.cd ? '<span class="sub2">' + md(r.cd) + "</span>" : "") + "</td>" +
+        '<td class="catsec">' + esc(r.s) + "</td></tr>";
+    }).join("");
+
+    var trs = [].slice.call(body.querySelectorAll("tr"));
+    var byN = {}, rowByN = {};
+    rows.forEach(function (r) {
+      byN[r.n] = (r.t + " " + r.sh + " " + r.cd + " " + r.tp.join(" ") + " " + r.s).toLowerCase();
+      rowByN[r.n] = r;
+    });
+    var sec = "all", flag = "all", q = "";
+
+    function apply() {
+      var shown = 0;
+      trs.forEach(function (tr) {
+        var n = +tr.getAttribute("data-n");
+        var r = rowByN[n];
+        var okSec = sec === "all" || tr.getAttribute("data-sec") === sec;
+        var okFlag = flag === "all" ||
+          (flag === "finding" && r.st === "finding") ||
+          (flag === "testing" && r.bt) ||
+          (flag === "open" && !r.bt);
+        var okQ = !q || byN[n].indexOf(q) !== -1;
+        var ok = okSec && okFlag && okQ;
+        tr.style.display = ok ? "" : "none";
+        if (ok) shown++;
+      });
+      noneBox.style.display = shown ? "none" : "";
+      countEl.textContent = "Showing " + shown + " of " + rows.length + " conjectures.";
+    }
+
+    fbar.addEventListener("click", function (ev) {
+      var b = ev.target.closest(".fchip[data-sec]");
+      if (!b) return;
+      fbar.querySelectorAll(".fchip[data-sec]").forEach(function (x) {
+        x.setAttribute("aria-pressed", String(x === b));
+      });
+      sec = b.getAttribute("data-sec");
+      apply();
+    });
+    document.querySelectorAll(".fchip[data-flag]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        document.querySelectorAll(".fchip[data-flag]").forEach(function (x) {
+          x.setAttribute("aria-pressed", String(x === b));
+        });
+        flag = b.getAttribute("data-flag");
+        apply();
+      });
+    });
+    document.getElementById("cq").addEventListener("input", function (ev) {
+      q = ev.target.value.trim().toLowerCase();
+      apply();
+    });
+
+    apply();
+  })
+  .catch(function (err) {
+    document.getElementById("catbody").innerHTML = "";
+    document.getElementById("catnone").style.display = "";
+    document.getElementById("catnone").innerHTML =
+      "The catalog could not be loaded. This page reads <code>data/conjectures.json</code> " +
+      "from the same folder. (" + esc(err.message) + ")";
+  });
+</script>
+
+</body>
+</html>
