@@ -120,6 +120,14 @@ ul.hits li:last-child { border-bottom: 0; }
 ul.hits .ht { font-size: .88rem; line-height: 1.4; }
 ul.hits .ht b { font-weight: 600; }
 ul.hits .ht span { display: block; margin-top: .12rem; font-size: .81rem; color: var(--text-soft); max-width: 86ch; }
+ul.hits li.claimed .ht { color: var(--text-soft); text-decoration: line-through;
+  text-decoration-color: var(--border-subtle); }
+.hclaim { display: inline-block; padding: .05rem .4rem; border-radius: 999px;
+  font-size: .62rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+  white-space: nowrap; vertical-align: .09rem;
+  color: var(--red-ink); background: var(--red-bg); border: 1px solid var(--red-line); }
+ul.hits .ht .hclaim { display: inline-block; margin-left: .45rem; text-decoration: none; }
+.asof { margin: 0 0 .9rem; font-size: .82rem; color: var(--text-soft); max-width: 92ch; }
 .steps { counter-reset: s; list-style: none; margin: 1rem 0 0; padding: 0; }
 .steps li { counter-increment: s; position: relative; padding: 0 0 .8rem 2.1rem; }
 .steps li::before { content: counter(s); position: absolute; left: 0; top: .05rem;
@@ -317,6 +325,7 @@ ul.hits .ht span { display: block; margin-top: .12rem; font-size: .81rem; color:
       <input type="search" id="fq" placeholder="Filter by name or topic" aria-label="Filter faculty" />
     </div>
 
+    <p class="asof">Entries struck through and marked <span class="hclaim">claimed</span> are ones Anthropic has since marked as having work under way, which closes them to new applications. Claim status checked 26 December 2026, when 29 of the 270 entries were closed.</p>
     <div id="faclist"></div>
     <div class="none" id="facnone" style="display:none">No faculty match that filter.</div>
   </section>
@@ -375,6 +384,11 @@ ul.hits .ht span { display: block; margin-top: .12rem; font-size: .81rem; color:
 </footer>
 
 <script>
+/* Entries Anthropic has marked as having work under way, as of 26 December 2026.
+   Once an entry is marked, the site stops accepting new applications for it.
+   Regenerate with tools/refresh-flags.py. */
+var CLAIMED = [4, 7, 18, 22, 35, 39, 43, 44, 50, 104, 115, 161, 168, 174, 175, 212, 230, 262, 271, 278, 293, 294, 295, 296, 297, 298, 304, 319, 323];
+
 var FACULTY = [
   ["Joel Belasco","strong","Bacterial mRNA decay, 5-prime caps, RNase E and RppH. The catalog's cut-and-reseal entries are the decay question run backwards.",[
     [26,"Religation of RNase L-cleaved mRNA in human cells, with ribosomes reading across the new junctions."],
@@ -482,10 +496,12 @@ var FACULTY = [
     [12,"A gut phage recombinase shuffling five nonidentical repeats into 115 of the 120 possible orders, all in frame."],
     [255,"Modification-driven sequencing error in uncultured phages, relevant to any methylation call made from Nanopore data."]]],
   ["Benjamin tenOever","strong","Innate antiviral immunity, RNA-based defense systems, ADAR and L7Ae biology, programmable RNA and vector platforms.",[
-    [304,"ADAR edits fixed as DNA changes in human retrocopies, clustered at Alu hairpins."],
-    [278,"ADAR1-like Zalpha domains in bacterial antiphage proteins sensing Z-DNA."],
+    [184,"Heritable A-to-G editing of germline SINE retrotransposons in the swamp guppy. Tracts sit on the template strand, and appear in 203 of 5,106 young full-length copies but 1 of 641 promoter-less truncated copies, tying the editing to transcription."],
     [155,"Dinoflagellate nuclear genomes encoding a native family of prokaryotic-type Argonautes, with introns in 11 of 13 gene models arguing against contamination."],
-    [1,"Stalked ciliates splicing arrays of 1- and 2-nucleotide exons, with up to 99 introns removed in a row."]]],
+    [261,"Hypervariable box C/D snoRNA-like guides targeting strain-variable mRNAs in two Parmales algae that have no detectable Argonaute, so RNA-guided targeting without RNA interference."],
+    [1,"Stalked ciliates splicing arrays of 1- and 2-nucleotide exons, with up to 99 introns removed in a row."],
+    [304,"ADAR edits fixed as DNA changes in human retrocopies, clustered at Alu hairpins."],
+    [278,"ADAR1-like Zalpha domains in bacterial antiphage proteins sensing Z-DNA."]]],
   ["Jeffrey Weiser","strong","Pneumococcal colonization and transmission, capsule, bacteriocin competition, neuraminidase and mucus remodeling.",[
     [112,"Bacterial mimicry of host IgA and pIgR at a colonized mucosal surface."],
     [9,"Accurate template copying as a source of surface protein variation."],
@@ -521,7 +537,10 @@ function cnum(n) {
   var noneBox = document.getElementById("facnone");
   var html = FACULTY.map(function (f, i) {
     var hits = f[3].map(function (h) {
-      return '<li><span>' + cnum(h[0]) + '</span><span class="ht">' + esc(h[1]) + "</span></li>";
+      var gone = CLAIMED.indexOf(h[0]) !== -1;
+      return '<li' + (gone ? ' class="claimed"' : '') + '><span>' + cnum(h[0]) +
+        '</span><span class="ht">' + esc(h[1]) +
+        (gone ? '<span class="hclaim">claimed</span>' : "") + "</span></li>";
     }).join("");
     return '<div class="fac" data-i="' + i + '" data-tier="' + f[1] + '">' +
       '<div class="fachead"><h3>' + esc(f[0]) + "</h3>" +
